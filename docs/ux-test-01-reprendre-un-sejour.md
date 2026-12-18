@@ -43,3 +43,13 @@ V0.4 : deux vues Récap et Planning, budget estimé (420 € fictifs pour deux p
 ### Retest V0.4
 
 Reprendre le séjour existant sans réinitialisation. Vérifier la lisibilité du récap et l'identification du budget estimé et souhaité. Modifier le budget souhaité à 350 € et observer la compréhension de l'écart, puis le remettre à 500 €. Retrouver la visite dans le planning. Vérifier que le statut de réservation est conservé.
+
+## Retour V0.4 et évolution V0.5
+
+Le changement de budget a fonctionné sur téléphone. Le budget était encore jugé trop encombrant et explicatif. La palette de présentation ne correspondait pas à la référence DENSO. Le planning ne représentait que le samedi et devait être plus proche d'un calendrier.
+
+V0.5 : récap compact avec estimation et objectif cliquables en haut à droite, sans libellé visible supplémentaire. Le panneau de budget explicite les deux montants. Palette argent, blanc et graphite, sans reprendre la palette des présentations. Calendrier avec les trois dates du vendredi 19 au dimanche 21 mars, deux nuits d'hébergement sur une carte couvrant la durée du séjour, moments flexibles par périodes et heure exacte pour la visite guidée. Les jours sans autre activité restent vides. Les réservations sont reliées au récap et les données locales sont conservées. Les montants restent fictifs.
+
+### Retest V0.5
+
+Ouvrir le séjour, retrouver et modifier le budget souhaité en touchant les montants. Ouvrir le planning et retrouver la visite du samedi et les deux nuits d'hébergement. Vérifier les statuts depuis le calendrier. Recueillir le ressenti sur la lisibilité et la direction visuelle.
