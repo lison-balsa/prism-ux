@@ -59,3 +59,9 @@ Ouvrir le séjour, retrouver et modifier le budget souhaité en touchant les mon
 La lecture des informations du séjour et le calendrier sont jugés plus clairs. Retour visuel : palette trop désaturée sur téléphone et formes trop arrondies. Les notifications noires après validation et remise à faire sont jugées redondantes avec le changement de statut.
 
 V0.6 conserve les interactions et les données locales. L'identité mobile utilise un accent pétrole plus affirmé, un fond clair et des surfaces blanches, des angles courts, une grille de calendrier avec séparateurs fins, des onglets soulignés et des statuts colorés. Les confirmations visuelles temporaires sont supprimées ; les statuts restent visibles directement dans les listes et le calendrier, avec une annonce discrète pour les lecteurs d'écran. Contrastes des principales associations texte/fond vérifiés. Les tests fonctionnels du parcours et de la persistance passent.
+
+## Retour V0.6 et évolution V0.7
+
+Les onglets soulignés et la direction visuelle sont préférés. La tuile principale est jugée trop imposante. La grille du planning occupe trop d'espace vertical du fait de hauteurs minimales fixes ; la couleur devrait se limiter aux événements. Les cadres des réservations paraissent encombrants.
+
+V0.7 conserve l'accent pétrole, le budget compact et les deux onglets. La tuile d'accueil regroupe icône, titre et dates dans une ligne et réduit la hauteur du statut. Le récap présente les réservations en lignes cliquables sans cartes encadrées, avec un séparateur entre les éléments et une icône de statut. Le calendrier conserve les trois dates, les créneaux flexibles et l'heure de la réservation ; les lignes s'ajustent au contenu et la couleur est limitée aux événements. Les statuts, le budget et la persistance ont passé les tests fonctionnels automatisés ; le rendu mobile reste à vérifier par retest.
