@@ -1,4 +1,4 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f4f6f6"><title>SuperVPA • Prototype UX V0.10</title><style>
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f4f6f6"><title>SuperVPA • Prototype UX V0.11</title><style>
 :root{--bg:#f6f5f2;--paper:#fff;--ink:#303034;--muted:#777572;--line:#e6e3de;--accent:#70538f;--soft:#eee8f3;--green:#597a68;--shadow:0 12px 40px #27232d0b}*{box-sizing:border-box}body{margin:0;background:#e8e6e2;color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,textarea{font:inherit}button{cursor:pointer;color:inherit}button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}button{border:0;background:none;text-align:left}svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;flex:none}.shell{max-width:440px;margin:auto;background:var(--bg);height:100dvh;min-height:450px;display:flex;flex-direction:column;position:relative;overflow:hidden;box-shadow:0 0 70px #27232d12}.top{padding: max(16px,env(safe-area-inset-top)) 22px 10px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-size:24px;font-weight:730;letter-spacing:-1.3px}.brand b{color:var(--accent)}.iconbtn{width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;background:var(--paper)}.headleft{display:flex;align-items:center;gap:10px}.headleft .iconbtn{width:34px;height:34px}.main{overflow:auto;flex:1;padding:8px 22px 28px;scrollbar-width:thin}.eyebrow{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}.status{font-size:12px;color:var(--green);display:flex;align-items:center;gap:6px}.dot{width:7px;height:7px;background:var(--green);border-radius:50%}h1{font-size:29px;letter-spacing:-1.1px;line-height:1.12;margin:12px 0 6px;font-weight:650}h2{font-size:17px;letter-spacing:-.3px;margin:0;font-weight:650}p{margin:0}.muted{color:var(--muted);font-size:13px}.section{margin-top:24px}.sectionhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:11px;gap:8px}.link{color:var(--accent);font-size:12px;font-weight:650;padding:5px 0}.card{background:var(--paper);border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow)}.project{width:100%;display:flex;gap:13px;align-items:center;padding:13px}.tileicon{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;flex:none;background:var(--soft);color:var(--accent)}.grow{flex:1;min-width:0}.label{font-weight:650;font-size:14px}.sub{color:var(--muted);font-size:12px;margin-top:3px}.chev{color:#99958f;width:16px;height:16px}.tag{display:inline-flex;font-size:10px;color:var(--accent);background:var(--soft);padding:3px 7px;border-radius:6px;margin-top:7px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.module{min-height:111px;padding:13px;display:flex;flex-direction:column;align-items:flex-start;gap:8px;position:relative}.module .tileicon{width:35px;height:35px;border-radius:10px}.module .tileicon svg{width:19px;height:19px}.module .label{line-height:1.2}.module .sub{font-size:11px;margin:0}.terracotta{background:#f4e7de;color:#9c6246}.sage{background:#e5eee7;color:#55725d}.stone{background:#ebe9e3;color:#736c5c}.chatrow{display:flex;align-items:center;width:100%;gap:11px;padding:12px 0}.chatrow+.chatrow{border-top:1px solid var(--line)}.chatrow svg{color:var(--muted)}.assistantbar{display:flex;align-items:center;gap:10px;border:1px solid #e0d5e9;background:#f0eaf5;border-radius:14px;padding:11px 13px;width:100%;margin-top:22px}.assistantbar .tileicon{background:#e3d6ef;width:34px;height:34px}.assistantbar .label{font-size:13px}.nav{border-top:1px solid var(--line);padding:7px 10px max(9px,env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(4,1fr);background:#fff;gap:2px}.nav button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 0;font-size:10px;color:var(--muted);border-radius:12px}.nav button.active{color:var(--accent);font-weight:700;background:#f3eef7}.nav svg{width:21px;height:21px}.stack{display:grid;gap:10px}.primary{background:var(--ink);color:white;border-radius:12px;padding:12px 15px;text-align:center;font-weight:650;width:100%}.secondary{border:1px solid var(--line);border-radius:12px;padding:11px 13px;background:white;text-align:center;width:100%}.tabs{display:flex;gap:6px;overflow:auto;margin:16px 0}.tabs button{white-space:nowrap;border:1px solid var(--line);background:white;border-radius:20px;padding:7px 12px;font-size:12px}.tabs .sel{background:var(--ink);border-color:var(--ink);color:#fff}.hero{padding:18px;background:#e9e3ed;border-radius:20px;margin-top:12px}.hero h1{font-size:28px}.hero .muted{color:#6e6176}.statgrid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}.stat{padding:13px}.stat strong{font-size:22px;letter-spacing:-.5px;display:block}.detailrow{padding:14px;display:flex;align-items:center;gap:12px;width:100%}.detailrow+.detailrow{border-top:1px solid var(--line)}.note{padding:12px;border:1px dashed #d5d0c8;border-radius:12px;color:var(--muted);font-size:12px;margin-top:18px}.overlay{position:absolute;inset:0;background:#26222e55;z-index:5;display:flex;align-items:flex-end}.sheet{background:var(--paper);border-radius:24px 24px 0 0;width:100%;padding:14px 20px max(20px,env(safe-area-inset-bottom));max-height:85%;overflow:auto;box-shadow:0 -10px 40px #24202b18}.handle{width:32px;height:4px;background:#d6d2d6;border-radius:4px;margin:0 auto 15px}.sheethead{display:flex;align-items:center;gap:10px;margin-bottom:15px}.context{font-size:12px;background:var(--soft);color:var(--accent);padding:9px 12px;border-radius:10px;margin:10px 0}.bubble{background:#f2f1ef;padding:12px;border-radius:13px;margin:10px 0;font-size:14px}.bubble.user{background:var(--soft);margin-left:24px}.compose{display:flex;gap:8px;margin-top:14px}.compose input{min-width:0;flex:1;border:1px solid var(--line);border-radius:12px;padding:10px}.compose button{background:var(--ink);color:white;border-radius:12px;padding:10px}.compose button svg{width:19px;height:19px}.empty{border:1px dashed var(--line);border-radius:15px;padding:16px;color:var(--muted);font-size:13px}.switch{width:34px;height:20px;border-radius:12px;background:#d2cfcb;position:relative;flex:none}.switch.on{background:var(--green)}.switch:after{content:'';position:absolute;top:3px;left:3px;width:14px;height:14px;border-radius:50%;background:#fff}.switch.on:after{left:17px}.desktopnote{display:none}@media(min-width:700px){body{display:grid;place-items:center;min-height:100dvh}.shell{height:min(900px,94dvh);width:440px;border-radius:28px}.desktopnote{display:block;position:fixed;left:24px;bottom:22px;font-size:12px;color:#77716d;max-width:210px}}@media(prefers-reduced-motion:no-preference){.sheet{animation:rise .18s ease-out}@keyframes rise{from{transform:translateY(25px);opacity:.5}to{transform:none;opacity:1}}}
 
 :root{--bg:#f8f8f7;--paper:#fff;--ink:#303034;--muted:#69696c;--line:#e6e5e3;--accent:#70538f;--soft:#eee8f3;--shadow:none}body{background:#e8e7e5}.shell{max-width:430px;min-height:0}.top{padding: max(14px,env(safe-area-inset-top)) 20px 10px;flex-shrink:0}.brand{font-size:21px;letter-spacing:-.7px}.main{min-height:0;padding:4px 20px 88px;scrollbar-width:none}.main::-webkit-scrollbar{display:none}.nav{flex-shrink:0;padding:7px 10px max(11px,env(safe-area-inset-bottom));}.nav button.active{background:none}.nav button{font-size:11px}.section{margin-top:22px}.sectionhead{margin-bottom:10px}h1{font-size:32px;margin:9px 0 5px}h2{font-size:17px}.card{box-shadow:none}.homegrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.feature{grid-column:1/-1;background:#ede8e2;border-radius:20px;overflow:hidden;padding:0;display:block;width:100%;text-align:left}.feature > svg{display:block;width:100%;height:100px;stroke:none}.featurecopy .chev{width:16px;height:16px;flex:none}.featurecopy{padding:13px 15px 15px;display:flex;align-items:center;gap:8px}.featurecopy .label{font-size:18px;letter-spacing:-.4px}.personal{min-height:108px;padding:12px;border-radius:16px;background:#fff;display:flex;flex-direction:column;align-items:flex-start;gap:6px;border:1px solid var(--line);width:100%}.personal .tileicon{width:32px;height:32px;border-radius:10px}.personal .tileicon svg{width:18px;height:18px}.personal .label{font-size:14px}.personal .sub{line-height:1.35;margin:0}.addactivity{margin-top:11px;display:flex;align-items:center;justify-content:center;gap:7px;width:100%;border:1px solid var(--line);border-radius:13px;padding:9px 12px;font-weight:600;color:var(--accent);font-size:13px;background:transparent}.addactivity svg{width:17px;height:17px}.fab{position:absolute;bottom:calc(76px + env(safe-area-inset-bottom,0px));right:18px;z-index:3;display:grid;place-items:center;width:53px;height:53px;border-radius:50%;background:var(--accent);color:white;box-shadow:0 4px 14px #392a5a35;text-align:center}.fab svg{width:26px;height:26px}.project .sub{font-size:12px}.chatrow{padding:10px 0}.thread{display:flex;flex-direction:column;min-height:100%}.thread .compose{margin-top:auto;padding-top:20px}.thread .bubble{max-width:92%}.thread .bubble.user{align-self:flex-end}.thread .sub{margin-top:9px}.desktopnote{display:none}@media(min-width:560px){body{display:grid;place-items:center;min-height:100dvh}.shell{width:390px;max-width:none;height:844px;min-height:0;border-radius:30px;zoom:var(--preview-scale,1);box-shadow:0 10px 45px #28232e20;border:1px solid #d5d3d0}.desktopnote{display:none}}@media(max-width:559px){.shell{height:100dvh;width:100%;border-radius:0}.fab{bottom:calc(76px + env(safe-area-inset-bottom,0px))}}@media(max-height:500px) and (max-width:559px){.fab{bottom:66px}}
@@ -159,7 +159,34 @@ body{background:#e5e9e9}.shell{background:var(--bg)}.top{padding: max(14px,env(s
 .calendar .calendar-cell.drop-hot{background:#e8dff5!important;box-shadow:inset 0 0 0 2px #6b4c91!important}
 [data-drag-source].is-source{opacity:.48}
 .drag-ghost{position:fixed;z-index:2000;pointer-events:none;transform:translate(-50%,calc(-100% - 13px));max-width:180px;padding:9px 12px;border-radius:5px;background:#6b4c91;color:white;font-size:13px;font-weight:650;box-shadow:0 6px 20px #21153445;line-height:1.3}
-</style></head><body><aside class="desktopnote">PRISM / SuperVPA<br>Prototype de navigation UX V0.10<br>Données et assistant simulés.</aside><div class="shell"><header class="top" id="top"></header><main class="main" id="main"></main><nav class="nav" id="nav" aria-label="Navigation principale"></nav><button class="fab" id="fab" aria-label="Parler au VPA" onclick="launchVPA()"></button><div id="live-status" class="status-only" role="status" aria-live="polite"></div><div id="modal"></div></div><script>
+
+/* V0.11 – ordre intrajournalier, appui long et suggestions compactes */
+.compact-placement{display:flex;align-items:center;gap:6px;padding:0;border:0;background:transparent;margin-top:12px}
+.compact-placement .placement-chip{flex:1;min-width:0;margin:0;padding:9px 10px;min-height:44px}
+.compact-placement .placement-cancel{flex:none;width:44px;height:44px;margin:0;color:#6b4c91;background:transparent}
+.compact-placement .placement-duration{font-size:11px}
+.compact-placement+.calendar{margin-top:9px}
+.calendar .calendar-slot-target{display:flex;flex-direction:column;justify-content:flex-start;background:#f8f6fc;box-shadow:inset 0 0 0 1px #ded4ea;padding:3px;gap:3px}
+.calendar .calendar-slot-target:hover{background:#f8f6fc;box-shadow:inset 0 0 0 1px #ded4ea}
+.calendar .slot-insert{position:relative;display:grid;place-items:center;flex:none;width:100%;height:28px;min-height:28px;padding:0;border:0;color:#6b4c91;border-radius:3px;background:#f1edf7}
+.calendar .slot-insert.is-empty{flex:1;min-height:44px}
+.calendar .slot-insert:active,.calendar .slot-insert:focus-visible{background:#e5d9f3;outline:1px solid #6b4c91;outline-offset:-1px}
+.slot-insert svg{width:15px;height:15px;stroke-width:1.75}
+.calendar .placement-disabled{background:#f4f4f4}
+.calendar button.calendar-event[data-drag-source]{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:grab}
+.calendar .calendar-event[data-event-id]{position:relative}
+.calendar .calendar-event.drop-before::before,.calendar .calendar-event.drop-after::after{content:'';position:absolute;left:0;right:0;height:3px;background:#6b4c91;border-radius:3px;z-index:2;pointer-events:none}
+.calendar .calendar-event.drop-before::before{top:-3px}
+.calendar .calendar-event.drop-after::after{bottom:-3px}
+.calendar .slot-insert.drop-insert{background:#e1d3f0;box-shadow:inset 0 0 0 2px #6b4c91}
+.calendar .calendar-cell.drop-hot{background:#f0eaf8!important;box-shadow:inset 0 0 0 1px #b49bce!important}
+.calendar .calendar-cell.drop-empty{box-shadow:inset 0 0 0 2px #6b4c91!important}
+.map-suggestion-add{display:grid;place-items:center;width:40px;height:40px;padding:0;border:0;border-radius:6px;color:#fff;background:#096b68}
+.map-suggestion-add svg{width:23px;height:23px;stroke-width:2}
+.trip-map .suggestion-map-popup .maplibregl-popup-content,.trip-map .suggestion-map-popup .leaflet-popup-content-wrapper{padding:3px;border-radius:7px;box-shadow:0 2px 6px #203b3d25}
+.trip-map .suggestion-map-popup .leaflet-popup-content{margin:0;width:40px!important}
+.trip-map .suggestion-map-popup .maplibregl-popup-tip{border-top-color:white}
+</style></head><body><aside class="desktopnote">PRISM / SuperVPA<br>Prototype de navigation UX V0.11<br>Données et assistant simulés.</aside><div class="shell"><header class="top" id="top"></header><main class="main" id="main"></main><nav class="nav" id="nav" aria-label="Navigation principale"></nav><button class="fab" id="fab" aria-label="Parler au VPA" onclick="launchVPA()"></button><div id="live-status" class="status-only" role="status" aria-live="polite"></div><div id="modal"></div></div><script>
 const paths={home:'<path d="m3 10 9-7 9 7v10H3z"/><path d="M9 20v-6h6v6"/>',grid:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',chat:'<path d="M20 11a8 8 0 0 1-8 8H5l1-4a8 8 0 1 1 14-4Z"/><path d="M9 11h6"/>',brain:'<path d="M12 5c-3-4-7-1-7 2-3 1-3 6 0 7-1 4 4 6 7 3 3 3 8 1 7-3 3-1 3-6 0-7 0-3-4-6-7-2Z"/><path d="M12 5v12M8 9l-3 2m11-2 3 2M8 15l4-2m4 2-4-2"/>',user:'<circle cx="12" cy="8" r="3.5"/><path d="M5 20v-2a7 7 0 0 1 14 0v2"/>',trip:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M8 7v13m8-13v13"/>',car:'<path d="m5 10 2-5h10l2 5M3 11l2-1h14l2 1v6H3zM5 17v2m14-2v2M6 13h2m8 0h2"/>',basket:'<path d="M3 10h18l-3 10H6L3 10Zm4 0 5-7 5 7M10 14v3m4-3v3"/>',calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 4h3m3 0h3m-9 3h3"/>',chevron:'<path d="m9 6 6 6-6 6"/>',back:'<path d="m15 6-6 6 6 6"/>',wave:'<path d="M3 10v4m4-7v10m5-14v18m5-15v12m4-8v4"/>',plus:'<path d="M12 5v14M5 12h14"/>',heart:'<path d="M20 8c0-5-6-6-8-2-2-4-8-3-8 2 0 5 8 11 8 11s8-6 8-11Z"/>',settings:'<path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',wallet:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M21 10h-6v4h6"/>',bookmark:'<path d="M6 3h12v18l-6-4-6 4z"/>',map:'<path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16m6-14v16"/>',check:'<path d="m5 12 4 4L19 6"/>',x:'<path d="m6 6 12 12M18 6 6 18"/>',send:'<path d="m3 11 18-8-8 18-2-8-8-2Zm8 2L21 3"/>'};const I=(n,cl='')=>`<svg class="${cl}" viewBox="0 0 24 24" aria-hidden="true">${paths[n]||paths.grid}</svg>`;const modules=[{id:'wp',name:'Week-end',desc:'Organiser un séjour',icon:'trip',color:'',full:'Weekend Planner'},{id:'tc',name:'Mon véhicule',desc:'Découvrir une fonction',icon:'car',color:'sage',full:'Technical Coach'},{id:'ps',name:'Mes courses',desc:'Préparer ma liste',icon:'basket',color:'terracotta',full:'Personal Shopper'}];let activities=[{id:'rome',module:'wp',name:'Week-end à Rome',desc:'19 – 21 mars · 2 réservations à effectuer',state:'2 réservations à effectuer'},{id:'grocery',module:'ps',name:'Courses de la semaine',desc:'18 articles · Liste prête',state:'Liste prête'},{id:'acc',module:'tc',name:'Régulateur adaptatif',desc:'Explication consultée hier',state:'Explication consultée'}];const conversations=[{name:'Préparer notre week-end',desc:'Aujourd’hui · Véhicule',context:'Week-end à Rome'},{name:'Comprendre le régulateur',desc:'Hier · Véhicule',context:'Régulateur adaptatif'},{name:'Idées de repas',desc:'Lundi · Téléphone',context:'Courses de la semaine'}];if(new URLSearchParams(location.search).has('empty')){activities=[];conversations.length=0;}const storageKey='prism-ux-v03-rome';const budgetKey='prism-ux-v04-budget';const placementKey='prism-ux-placed-suggestions-v10';const estimatedBudget=420;let targetBudget=500;const params=new URLSearchParams(location.search);const emptyMode=params.has('empty');if(params.has('reset')){try{localStorage.removeItem(storageKey);localStorage.removeItem(budgetKey);localStorage.removeItem(placementKey)}catch{}params.delete('reset');history.replaceState(null,'',location.pathname+(params.size?'?'+params.toString():''))}try{const v=localStorage.getItem(budgetKey);if(v!==null&&Number.isFinite(Number(v))&&Number(v)>0)targetBudget=Number(v)}catch{}const romeTasks=[{id:'hotel',title:'Hébergement',sub:'Hôtel près du centre · 2 nuits',icon:'trip',details:'Du vendredi 19 au dimanche 21 mars · 2 personnes',place:'Secteur Trevi (indicatif)',latlng:[41.9009,12.4833],action:'Confirmer l’hébergement'},{id:'visit',title:'Visite guidée',sub:'Samedi 20 mars · 14 h 30',icon:'calendar',details:'Samedi 20 mars à 14 h 30 · 2 personnes',place:'Colisée',latlng:[41.8903,12.4922],action:'Réserver la visite guidée'}];let completed=[];try{const saved=JSON.parse(localStorage.getItem(storageKey)||'[]');if(Array.isArray(saved))completed=saved.filter(x=>romeTasks.some(t=>t.id===x))}catch{}function remaining(){return romeTasks.filter(t=>!completed.includes(t.id)).length}function syncRome(){const a=activities.find(a=>a.id==='rome');if(!a)return;const n=remaining();a.state=n===0?'Réservations confirmées':n===1?'1 réservation à effectuer':'2 réservations à effectuer';a.desc='19 – 21 mars · '+a.state}syncRome();let currentChat=0;let screen='home',active='home',selected=null,filter='all',detailtab='Récap',modalOpen=false,previous='activities';const $=id=>document.getElementById(id);const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const mod=id=>modules.find(m=>m.id===id);const badge=(m)=>`<span class="tileicon ${m.color}">${I(m.icon)}</span>`;const section=(t,body,action='')=>`<section class="section"><div class="sectionhead"><h2>${t}</h2>${action}</div>${body}</section>`;const row=(a)=>`<button class="card project" onclick="openActivity('${a.id}')">${badge(mod(a.module))}<div class="grow"><div class="label">${esc(a.name)}</div><div class="sub">${esc(a.desc)}</div></div>${I('chevron','chev')}</button>`;const tiles=()=>`<div class="grid">${modules.map(m=>`<button class="card module" onclick="openModule('${m.id}')">${badge(m)}<div class="label">${m.name}</div><div class="sub">${m.desc}</div></button>`).join('')}</div>`;const chatlist=(limit=conversations.length)=>conversations.slice(0,limit).map((c,i)=>`<button class="chatrow" onclick="openChat(${i})">${I('chat')}<div class="grow"><div class="label">${c.name}</div><div class="sub">${c.desc}</div></div>${I('chevron','chev')}</button>`).join('');const assistant=(ctx='')=>`<button class="assistantbar" onclick="openAssistant()"><span class="tileicon">${I('wave')}</span><div class="grow"><div class="label">Demander au VPA</div><div class="sub">${ctx?'À propos de cette activité':'Une question, une idée, un projet ?'}</div></div>${I('chevron','chev')}</button>`;
 function homeCards(){if(!activities.length)return '<div class="empty">Vos activités apparaîtront ici lorsque vous en aurez créé une.</div>';return '<div class="homegrid">'+activities.slice(0,3).map((a,i)=>i===0?`<button class="feature" onclick="openActivity('${a.id}')"><div class="featurecopy">${badge(mod(a.module))}<div class="grow"><div class="label">${esc(a.name)}</div><div class="sub">${a.id==='rome'?'19 – 21 mars · 2 personnes':esc(a.desc)}</div></div>${I('chevron','chev')}</div>${a.id==='rome'?`<div class="featurefoot">${remaining()?`<strong>${remaining()}</strong><span>réservation${remaining()>1?'s':''} à effectuer</span>`:`${I('check')}<span>Réservations confirmées</span>`}</div>`:''}</button>`:`<button class="personal" onclick="openActivity('${a.id}')">${badge(mod(a.module))}<div class="label">${esc(a.name)}</div><div class="sub">${esc(a.desc)}</div></button>`).join('')+'</div>'}function newActivitySheet(){showSheet('<div class="grow"><h2>Nouvelle activité</h2></div>',modules.filter(m=>m.id!=='pp').map(m=>`<button class="detailrow" onclick="closeSheet();createActivity('${m.id}')">${badge(m)}<div class="grow"><div class="label">${m.name}</div><div class="sub">${m.desc}</div></div>${I('chevron','chev')}</button>`).join('')+'<button class="addactivity" onclick="closeSheet();openAssistant(\'\')">'+I('wave')+' Autre demande au VPA</button>')}
 function fitPreview(){document.documentElement.style.setProperty('--preview-scale',Math.min(1,(innerHeight-24)/844,(innerWidth-24)/390))}addEventListener('resize',fitPreview);fitPreview();
@@ -180,65 +207,110 @@ let tripMap=null,tripMapView=null,focusedMapPlace=null,selectedSuggestion=null;
 
 const tripDays=[{id:'19',short:'Ven.',label:'Vendredi 19 mars'},{id:'20',short:'Sam.',label:'Samedi 20 mars'},{id:'21',short:'Dim.',label:'Dimanche 21 mars'}];
 const tripPeriods=[{id:'morning',label:'Matin'},{id:'afternoon',label:'Après-midi'},{id:'evening',label:'Soir'}];
-let placements={},pendingPlacement=null,dragState=null,suppressDragClickUntil=0;
+const baseEvents=[
+ {id:'walk',title:'Balade dans le centre',place:'Piazza Navona',description:'Balade libre dans le centre historique.',sub:'Balade'},
+ {id:'visit',title:'Visite guidée',place:'Colisée',sub:'14 h 30',fixed:true},
+ {id:'dinner',title:'Dîner libre',place:'',description:'Restaurant à choisir.',sub:'Dîner'}
+];
+const planEvents=[...baseEvents,...suggestedPlaces];
+const eventById=id=>planEvents.find(p=>p.id===id);
+const isSuggestion=id=>suggestedPlaces.some(p=>p.id===id);
+const availableSuggestions=()=>suggestedPlaces.filter(p=>!placements[p.id]).map((p,i)=>({...p,number:i+1}));
+const slotLabel=(day,period)=>tripDays.find(d=>d.id===day)?.label+' · '+tripPeriods.find(p=>p.id===period)?.label;
+const visitDate=()=>tripDays.find(d=>d.id===placements.visit.day).label;
+let placements={walk:{day:'20',period:'morning',order:0},visit:{day:'20',period:'afternoon',order:0},dinner:{day:'20',period:'evening',order:0}},pendingPlacement=null,dragState=null,suppressDragClickUntil=0;
 function validSlot(day,period){return tripDays.some(d=>d.id===day)&&tripPeriods.some(p=>p.id===period)}
 try{
-  const saved=JSON.parse(localStorage.getItem(placementKey)||'{}');
-  if(saved&&typeof saved==='object'&&!emptyMode)suggestedPlaces.forEach(p=>{const x=saved[p.id];if(x&&validSlot(x.day,x.period))placements[p.id]={day:x.day,period:x.period}});
+ const saved=JSON.parse(localStorage.getItem(placementKey)||'{}');
+ if(saved&&typeof saved==='object'&&!emptyMode)planEvents.forEach(p=>{
+  const x=saved[p.id];if(x&&validSlot(x.day,x.period)&&(!p.fixed||x.period==='afternoon'))placements[p.id]={day:x.day,period:x.period,order:Number.isFinite(x.order)?x.order:100+planEvents.indexOf(p)};
+ });
 }catch{}
-const slotLabel=(day,period)=>tripDays.find(d=>d.id===day)?.label+' · '+tripPeriods.find(p=>p.id===period)?.label;
+function syncVisitTask(){
+ const t=romeTasks.find(t=>t.id==='visit');t.sub=visitDate()+' · 14 h 30';t.details=visitDate()+' à 14 h 30 · 2 personnes';
+}
+syncVisitTask();
+function recordsInSlot(day,period,except=null){
+ return planEvents.filter(p=>p.id!==except&&placements[p.id]?.day===day&&placements[p.id]?.period===period).sort((a,b)=>placements[a.id].order-placements[b.id].order);
+}
+function canPlace(id,day,period){
+ if(!eventById(id)||!validSlot(day,period))return false;
+ if(id==='visit')return period==='afternoon'&&(!completed.includes('visit')||day===placements.visit.day);
+ return true;
+}
 function savePlacements(){if(!emptyMode){try{localStorage.setItem(placementKey,JSON.stringify(placements))}catch{}}}
 function beginPlacement(id){
-  if(!suggestedPlaces.some(p=>p.id===id))return;
-  closeSheet();pendingPlacement=id;detailtab='Planning';render();
+ if(!eventById(id))return;closeSheet();pendingPlacement=id;detailtab='Planning';render();
 }
 function cancelPlacement(){pendingPlacement=null;render(false)}
-function commitPlacement(id,day,period){
-  if(!suggestedPlaces.some(p=>p.id===id)||!validSlot(day,period))return;
-  const wasPlaced=Boolean(placements[id]);
-  placements={...placements,[id]:{day,period}};savePlacements();
-  pendingPlacement=null;if(selectedSuggestion===id)selectedSuggestion=null;focusedMapPlace=id;
-  detailtab='Planning';render(false);announce(wasPlaced?'Activité déplacée':'Activité ajoutée au planning');
+function commitPlacement(id,day,period,beforeId=null){
+ if(!canPlace(id,day,period))return;
+ const prev=placements[id],wasPlaced=Boolean(prev),items=recordsInSlot(day,period,id).map(p=>p.id);
+ const index=beforeId===null?-1:items.indexOf(beforeId);items.splice(index<0?items.length:index,0,id);
+ if(prev&&(prev.day!==day||prev.period!==period))recordsInSlot(prev.day,prev.period,id).forEach((p,i)=>{placements[p.id]={...placements[p.id],order:i}});
+ items.forEach((key,i)=>{placements[key]={day,period,order:i}});syncVisitTask();savePlacements();
+ pendingPlacement=null;if(selectedSuggestion===id)selectedSuggestion=null;focusedMapPlace=id;
+ detailtab='Planning';render(false);announce(wasPlaced?'Activité déplacée':'Activité ajoutée au planning');
 }
 function removePlacedSuggestion(id){
-  if(!placements[id])return;
-  delete placements[id];savePlacements();if(focusedMapPlace===id)focusedMapPlace=null;pendingPlacement=null;closeSheet();render(false);announce('Activité retirée du planning');
+ if(!isSuggestion(id)||!placements[id])return;
+ const prev=placements[id];delete placements[id];recordsInSlot(prev.day,prev.period).forEach((p,i)=>{placements[p.id].order=i});
+ savePlacements();if(focusedMapPlace===id)focusedMapPlace=null;pendingPlacement=null;closeSheet();render(false);announce('Activité retirée du planning');
 }
 function openPlannedSuggestion(id){
-  if(Date.now()<suppressDragClickUntil)return;
-  const p=suggestedPlaces.find(p=>p.id===id),slot=placements[id];if(!p||!slot)return;
-  showSheet('<div class="grow"><h2>'+esc(p.title)+'</h2><p class="sub">'+esc(slotLabel(slot.day,slot.period))+'</p></div>',
-    '<div class="card taskdetail"><div class="label">'+esc(p.place)+'</div><p class="muted">'+esc(p.sub)+'</p><p>'+esc(p.description)+'</p></div><button class="primary" onclick="beginPlacement(\''+id+'\')">Déplacer</button><button class="secondary" onclick="removePlacedSuggestion(\''+id+'\')">Retirer du planning</button>');
+ if(Date.now()<suppressDragClickUntil)return;
+ const p=eventById(id),slot=placements[id];if(!p||!slot)return;
+ if(id==='visit'){openTask(id);return}
+ showSheet('<div class="grow"><h2>'+esc(p.title)+'</h2><p class="sub">'+esc(slotLabel(slot.day,slot.period))+'</p></div>',
+ '<div class="card taskdetail">'+(p.place?'<div class="label">'+esc(p.place)+'</div>':'')+(isSuggestion(id)?'<p class="muted">'+esc(p.sub)+'</p>':'')+'<p>'+esc(p.description)+'</p></div><button class="primary" onclick="beginPlacement(\''+id+'\')">Déplacer</button>'+(isSuggestion(id)?'<button class="secondary" onclick="removePlacedSuggestion(\''+id+'\')">Retirer du planning</button>':''));
 }
 function startSuggestionDrag(e,id){
-  if(e.button!==0||dragState||!suggestedPlaces.some(p=>p.id===id))return;
-  const source=e.currentTarget;
-  dragState={id,source,pointerId:e.pointerId,x:e.clientX,y:e.clientY,active:false,ghost:null,target:null};
-  try{source.setPointerCapture(e.pointerId)}catch{}
+ if(e.button!==0||dragState||!eventById(id))return;
+ const source=e.currentTarget,fromTray=source.classList.contains('placement-chip');
+ const d={id,source,pointerId:e.pointerId,x:e.clientX,y:e.clientY,lastX:e.clientX,lastY:e.clientY,active:false,ghost:null,target:null,hold:!fromTray&&e.pointerType==='touch',timer:null,moved:false};
+ dragState=d;try{source.setPointerCapture(e.pointerId)}catch{}
+ if(d.hold)d.timer=setTimeout(()=>{if(dragState===d)activateDrag(d)},300);
 }
-function dragTarget(x,y){return document.elementFromPoint(x,y)?.closest('.calendar-cell[data-day][data-period]')||null}
+function activateDrag(d){
+ if(d.active)return;clearTimeout(d.timer);d.active=true;
+ const ghost=document.createElement('div');ghost.className='drag-ghost';ghost.textContent=eventById(d.id).title;
+ document.body.appendChild(ghost);d.ghost=ghost;ghost.style.left=d.lastX+'px';ghost.style.top=d.lastY+'px';
+ document.querySelector('.calendar')?.classList.add('is-dragging');d.source.classList.add('is-source');
+}
+function dragTarget(x,y,id){
+ const hit=document.elementFromPoint(x,y),cell=hit?.closest('.calendar-cell[data-day][data-period]');
+ if(!cell||!canPlace(id,cell.dataset.day,cell.dataset.period))return null;
+ const insertion=hit.closest('[data-insert-before]');
+ if(insertion&&cell.contains(insertion))return {cell,before:insertion.dataset.insertBefore||null,indicator:insertion,edge:'insert'};
+ const cards=[...cell.querySelectorAll('[data-event-id]')].filter(el=>el.dataset.eventId!==id);
+ const before=cards.find(el=>y<el.getBoundingClientRect().top+el.getBoundingClientRect().height/2);
+ if(before)return {cell,before:before.dataset.eventId,indicator:before,edge:'before'};
+ return {cell,before:null,indicator:cards.at(-1)||cell,edge:cards.length?'after':'empty'};
+}
+function clearDragTarget(t){if(!t)return;t.cell.classList.remove('drop-hot');t.indicator.classList.remove('drop-before','drop-after','drop-insert','drop-empty')}
+function paintDragTarget(t){if(!t)return;t.cell.classList.add('drop-hot');t.indicator.classList.add('drop-'+t.edge)}
 function updateSuggestionDrag(e){
-  const d=dragState;if(!d||e.pointerId!==d.pointerId)return;
-  if(!d.active){
-    if(Math.hypot(e.clientX-d.x,e.clientY-d.y)<7)return;
-    d.active=true;
-    const ghost=document.createElement('div');ghost.className='drag-ghost';ghost.textContent=suggestedPlaces.find(p=>p.id===d.id).title;
-    document.body.appendChild(ghost);d.ghost=ghost;document.querySelector('.calendar')?.classList.add('is-dragging');d.source.classList.add('is-source');
-  }
-  e.preventDefault();d.ghost.style.left=e.clientX+'px';d.ghost.style.top=e.clientY+'px';
-  const next=dragTarget(e.clientX,e.clientY);
-  if(next!==d.target){d.target?.classList.remove('drop-hot');d.target=next;next?.classList.add('drop-hot')}
-  const main=$('main'),rect=main?.getBoundingClientRect();
-  if(rect){if(e.clientY>rect.bottom-38)main.scrollTop+=9;else if(e.clientY<rect.top+38)main.scrollTop-=9;}
+ const d=dragState;if(!d||e.pointerId!==d.pointerId)return;d.lastX=e.clientX;d.lastY=e.clientY;
+ const distance=Math.hypot(e.clientX-d.x,e.clientY-d.y);
+ if(distance>=7)d.moved=true;
+ if(!d.active){
+  if(distance<7||d.hold)return;
+  activateDrag(d);
+ }
+ e.preventDefault();d.ghost.style.left=e.clientX+'px';d.ghost.style.top=e.clientY+'px';
+ clearDragTarget(d.target);d.target=dragTarget(e.clientX,e.clientY,d.id);paintDragTarget(d.target);
+ const main=$('main'),rect=main?.getBoundingClientRect();
+ if(rect){if(e.clientY>rect.bottom-38)main.scrollTop+=9;else if(e.clientY<rect.top+38)main.scrollTop-=9;}
 }
 function finishSuggestionDrag(e,cancel=false){
-  const d=dragState;if(!d||e.pointerId!==d.pointerId)return;dragState=null;
-  const target=d.active&&!cancel?dragTarget(e.clientX,e.clientY):null;
-  d.ghost?.remove();d.target?.classList.remove('drop-hot');d.source.classList.remove('is-source');document.querySelector('.calendar')?.classList.remove('is-dragging');
-  try{d.source.releasePointerCapture(e.pointerId)}catch{}
-  if(!d.active)return;
-  suppressDragClickUntil=Date.now()+250;e.preventDefault();
-  if(target)commitPlacement(d.id,target.dataset.day,target.dataset.period);
+ const d=dragState;if(!d||e.pointerId!==d.pointerId)return;dragState=null;clearTimeout(d.timer);
+ const target=d.active&&d.moved&&!cancel?dragTarget(e.clientX,e.clientY,d.id):null;
+ d.ghost?.remove();clearDragTarget(d.target);d.source.classList.remove('is-source');document.querySelector('.calendar')?.classList.remove('is-dragging');
+ try{d.source.releasePointerCapture(e.pointerId)}catch{}
+ if(!d.active){if(d.moved)suppressDragClickUntil=Date.now()+250;return}
+ suppressDragClickUntil=Date.now()+250;e.preventDefault();
+ if(target)commitPlacement(d.id,target.cell.dataset.day,target.cell.dataset.period,target.before);
+ else if(d.moved&&!cancel)announce('Créneau indisponible');
 }
 document.addEventListener('pointermove',updateSuggestionDrag,{passive:false});
 document.addEventListener('pointerup',e=>finishSuggestionDrag(e));
@@ -247,7 +319,7 @@ document.addEventListener('click',e=>{if(Date.now()<suppressDragClickUntil&&e.ta
 
 let librePromise=null,leafletPromise=null,preferRaster=false;
 function tripPlaces(){
-  return [...romeTasks.map(t=>({...t,task:true,state:completed.includes(t.id)?'reserved':'pending'})),...flexiblePlaces.map(t=>({...t,task:false,state:'planned'})),...suggestedPlaces.map(t=>({...t,task:false,state:placements[t.id]?'planned':'suggestion',placed:Boolean(placements[t.id]),sub:placements[t.id]?slotLabel(placements[t.id].day,placements[t.id].period):t.sub}))];
+  return [...romeTasks.map(t=>({...t,task:true,state:completed.includes(t.id)?'reserved':'pending'})),...flexiblePlaces.map(t=>({...t,task:false,state:'planned',placed:true,sub:slotLabel(placements[t.id].day,placements[t.id].period)})),...suggestedPlaces.map(t=>({...t,number:availableSuggestions().find(p=>p.id===t.id)?.number,task:false,state:placements[t.id]?'planned':'suggestion',placed:Boolean(placements[t.id]),sub:placements[t.id]?slotLabel(placements[t.id].day,placements[t.id].period):t.sub}))];
 }
 const placeStatus=p=>({pending:'À réserver',reserved:'Réservé',planned:'Prévu',suggestion:'Suggestion'}[p.state]);
 const pinIcon=p=>p.state==='reserved'?'check':p.state==='pending'?'calendar':'map';
@@ -256,7 +328,7 @@ function markerHTML(p){
   return '<span class="map-pin '+p.state+(selected?' is-selected':'')+'">'+(p.state==='suggestion'?p.number:I(pinIcon(p)))+'</span>';
 }
 function suggestionRows(){
-  return suggestedPlaces.filter(p=>!placements[p.id]).map(p=>{
+  return availableSuggestions().map(p=>{
     const active=p.id===selectedSuggestion;
     return '<div class="suggestion-item'+(active?' selected':'')+'"><button id="suggestion-'+p.id+'" class="suggestion-row" onclick="selectTripPlace(\''+p.id+'\',\'row\')" aria-expanded="'+active+'" aria-controls="suggestion-detail-'+p.id+'"><span class="suggestion-number">'+p.number+'</span><span class="grow"><span class="label">'+esc(p.title)+'</span><span class="sub">'+esc(p.sub)+'</span></span>'+I('chevron','chev')+'</button><div id="suggestion-detail-'+p.id+'" class="suggestion-detail"'+(active?'':' hidden')+'><p>'+esc(p.description)+'</p><p class="sub">'+esc(p.place)+'</p><button class="suggestion-add" onclick="beginPlacement(\''+p.id+'\')" aria-label="Ajouter '+esc(p.title)+' au planning">'+I('plus')+' Ajouter</button></div></div>';
   }).join('');
@@ -302,10 +374,10 @@ function disposeTripMap(){
   tripMap=null;
 }
 function placePopup(p){
-  const title='<span class="label">'+esc(p.title)+'</span>';
-  const content=p.state==='suggestion'?'<div class="sub">'+esc(p.sub)+'</div><p class="popup-description">'+esc(p.description)+'</p><button class="suggestion-add popup-add" onclick="beginPlacement(\''+p.id+'\')">'+I('plus')+' Ajouter</button>':
-    '<div class="sub">'+esc(p.place)+'</div><div class="sub">'+esc(p.task&&p.id==='visit'?'Samedi 20 mars · 14 h 30':p.task?'19 – 21 mars · 2 nuits':p.sub)+'</div><div class="place-state '+p.state+'">'+placeStatus(p)+'</div>';
-  return '<div class="place-popup">'+(p.task||p.placed?'<button class="popup-title" onclick="'+(p.task?'openTask':'openPlannedSuggestion')+'(\''+p.id+'\')">'+title+I('chevron','chev')+'</button>':title)+content+'</div>';
+ if(p.state==='suggestion')return '<button class="map-suggestion-add" onclick="beginPlacement(\''+p.id+'\')" aria-label="Ajouter '+esc(p.title)+' au planning">'+I('plus')+'</button>';
+ const title='<span class="label">'+esc(p.title)+'</span>';
+ const content='<div class="sub">'+esc(p.place)+'</div><div class="sub">'+esc(p.task&&p.id==='hotel'?'19 – 21 mars · 2 nuits':p.sub)+'</div><div class="place-state '+p.state+'">'+placeStatus(p)+'</div>';
+ return '<div class="place-popup">'+(p.task||p.placed?'<button class="popup-title" onclick="'+(p.task?'openTask':'openPlannedSuggestion')+'(\''+p.id+'\')">'+title+I('chevron','chev')+'</button>':title)+content+'</div>';
 }
 const lngLat=p=>[p.latlng[1],p.latlng[0]];
 function glBounds(places){
@@ -323,7 +395,7 @@ async function startLibre(container,status){
   let popup=null,markers={},loaded=false,cancelLoad=null;
   const driver={kind:'libre',getView(){const c=m.getCenter();return {kind:'libre',center:[c.lng,c.lat],zoom:m.getZoom()}},remove(){if(cancelLoad)cancelLoad();popup?.remove();m.remove()},refresh(){
     places.forEach(p=>{const el=markers[p.id]?.getElement();if(!el)return;el.innerHTML=markerHTML(p);if(p.state==='suggestion')el.setAttribute('aria-pressed',String(p.id===selectedSuggestion));el.style.zIndex=p.id===selectedSuggestion?'20':''});
-  },show(p){if(!loaded)return;popup?.remove();if(!m.getBounds().contains(lngLat(p)))m.easeTo({center:lngLat(p),duration:220});popup=new M.Popup({offset:32,maxWidth:'210px',closeButton:true,closeOnClick:true}).setLngLat(lngLat(p)).setHTML(placePopup(p)).addTo(m)}};
+  },show(p){if(!loaded)return;popup?.remove();if(!m.getBounds().contains(lngLat(p)))m.easeTo({center:lngLat(p),duration:220});popup=new M.Popup({offset:32,maxWidth:'210px',closeButton:p.state!=='suggestion',closeOnClick:true,className:p.state==='suggestion'?'suggestion-map-popup':''}).setLngLat(lngLat(p)).setHTML(placePopup(p)).addTo(m)}};
   tripMap=driver;
   await new Promise((resolve,reject)=>{
     let settled=false;const timer=setTimeout(()=>finish(new Error('Fond Positron indisponible')),9000);
@@ -349,7 +421,7 @@ async function startRaster(container,status){
   const makeIcon=p=>L.divIcon({className:'trip-pin',html:markerHTML(p),iconSize:[40,42],iconAnchor:[20,40],popupAnchor:[0,-35]});
   const driver={kind:'raster',getView(){return {kind:'raster',center:m.getCenter(),zoom:m.getZoom()}},remove(){m.remove()},refresh(){
     places.forEach(p=>{const marker=markers[p.id];if(!marker)return;marker.setIcon(makeIcon(p));marker.setZIndexOffset(p.id===selectedSuggestion?1000:0);const el=marker.getElement();if(el){el.setAttribute('aria-label',p.title+' · '+placeStatus(p));if(p.state==='suggestion')el.setAttribute('aria-pressed',String(p.id===selectedSuggestion));}});
-  },show(p){if(popup)popup.remove();popup=L.popup({offset:[0,-30],maxWidth:210}).setLatLng(p.latlng).setContent(placePopup(p)).openOn(m)}};
+  },show(p){if(popup)popup.remove();popup=L.popup({offset:[0,-30],maxWidth:210,closeButton:p.state!=='suggestion',className:p.state==='suggestion'?'suggestion-map-popup':''}).setLatLng(p.latlng).setContent(placePopup(p)).openOn(m)}};
   tripMap=driver;
   const tiles=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,className:'quiet-osm-tiles',attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'});
   let good=false,errors=0;
@@ -389,40 +461,38 @@ function selectTripPlace(id,origin='pin'){
   if(p.task)openTask(p.id);
 }
 
-function calendarEvents(day,period,placing){
-  const events=[];
-  if(day==='20'&&period==='morning')events.push('<span class="calendar-event"><span class="cal-title">Balade dans le centre</span></span>');
-  if(day==='20'&&period==='afternoon'){
-    const done=completed.includes('visit'),tag=placing?'span':'button',action=placing?'':' onclick="openTask(\'visit\')" aria-label="Samedi 20 mars à 14 h 30, visite guidée, '+(done?'réservée':'à réserver')+'"';
-    events.push('<'+tag+' class="calendar-event fixed '+(done?'reserved':'')+'"'+action+'><span class="calendar-time">14 h 30</span><span class="cal-title">Visite guidée</span><span class="calendar-state '+(done?'confirmed':'')+'">'+(done?'Réservée':'À réserver')+'</span></'+tag+'>');
-  }
-  if(day==='20'&&period==='evening')events.push('<span class="calendar-event"><span class="cal-title">Dîner libre</span></span>');
-  suggestedPlaces.forEach(p=>{
-    const slot=placements[p.id];if(!slot||slot.day!==day||slot.period!==period)return;
-    const tag=placing?'span':'button',action=placing?'':' type="button" data-drag-source="'+p.id+'" onpointerdown="startSuggestionDrag(event,\''+p.id+'\')" onclick="openPlannedSuggestion(\''+p.id+'\')" aria-label="'+esc(p.title+', '+slotLabel(day,period)+', déplacer ou retirer')+'"';
-    events.push('<'+tag+' class="calendar-event placed-event'+(placing&&pendingPlacement===p.id?' moving-event':'')+'"'+action+'><span class="cal-title">'+esc(p.title)+'</span></'+tag+'>');
-  });
-  return events.join('');
+function calendarEvent(p,placing){
+ const slot=placements[p.id],done=completed.includes('visit'),tag=placing?'span':'button';
+ const action=placing?'':' type="button" data-drag-source="'+p.id+'" onpointerdown="startSuggestionDrag(event,\''+p.id+'\')" oncontextmenu="return false" onclick="openPlannedSuggestion(\''+p.id+'\')" aria-label="'+esc(p.title+', '+slotLabel(slot.day,slot.period)+(p.fixed?' · 14 h 30':'')+', déplacer')+'"';
+ if(p.fixed)return '<'+tag+' class="calendar-event fixed '+(done?'reserved':'')+'" data-event-id="'+p.id+'"'+action+'><span class="calendar-time">14 h 30</span><span class="cal-title">'+esc(p.title)+'</span><span class="calendar-state '+(done?'confirmed':'')+'">'+(done?'Réservée':'À réserver')+'</span></'+tag+'>';
+ return '<'+tag+' class="calendar-event'+(isSuggestion(p.id)?' placed-event':'')+'" data-event-id="'+p.id+'"'+action+'><span class="cal-title">'+esc(p.title)+'</span></'+tag+'>';
+}
+function insertButton(day,period,before,empty){
+ const p=eventById(pendingPlacement),target=before?eventById(before):null;
+ const label='Placer '+p.title+(target?' avant '+target.title:' en fin de créneau')+', '+slotLabel(day,period);
+ return '<button type="button" class="slot-insert'+(empty?' is-empty':'')+'" data-insert-before="'+(before||'')+'" onclick="commitPlacement(\''+p.id+'\',\''+day+'\',\''+period+'\','+(before?'\''+before+'\'':'null')+')" aria-label="'+esc(label)+'">'+I('plus')+'</button>';
 }
 function calendarSlot(day,period){
-  const attrs=' data-day="'+day+'" data-period="'+period+'"';
-  const events=calendarEvents(day,period,Boolean(pendingPlacement));
-  if(pendingPlacement){
-    return '<button class="calendar-cell calendar-slot-target"'+attrs+' type="button" onclick="commitPlacement(\''+pendingPlacement+'\',\''+day+'\',\''+period+'\')" aria-label="'+esc('Placer '+suggestedPlaces.find(p=>p.id===pendingPlacement).title+', '+slotLabel(day,period))+'">'+events+'<span class="slot-plus" aria-hidden="true">'+I('plus')+'</span></button>';
-  }
-  return '<div class="calendar-cell'+(events?'':' calendar-empty')+'"'+attrs+(events?'':' aria-hidden="true"')+'>'+events+'</div>';
+ const attrs=' data-day="'+day+'" data-period="'+period+'"',placing=Boolean(pendingPlacement);
+ const events=recordsInSlot(day,period,placing?pendingPlacement:null),valid=placing&&canPlace(pendingPlacement,day,period);
+ let content='';
+ if(valid){
+   if(!events.length)content=insertButton(day,period,null,true);
+   else content=events.map(p=>insertButton(day,period,p.id,false)+calendarEvent(p,true)).join('')+insertButton(day,period,null,false);
+ }else content=events.map(p=>calendarEvent(p,placing)).join('');
+ return '<div class="calendar-cell'+(valid?' calendar-slot-target':placing?' placement-disabled':events.length?'':' calendar-empty')+'"'+attrs+(!placing&&!events.length?' aria-hidden="true"':'')+'>'+content+'</div>';
 }
 function romePlanning(){
-  const moving=suggestedPlaces.find(p=>p.id===pendingPlacement),hotelDone=completed.includes('hotel'),hotelTag=moving?'span':'button';
-  const placement=moving?'<div class="placement-bar"><div class="placement-heading"><span>'+ (placements[moving.id]?'Déplacer':'Ajouter au planning')+'</span><button class="iconbtn placement-cancel" onclick="cancelPlacement()" aria-label="Annuler le placement">'+I('x')+'</button></div><div class="placement-chip" data-drag-source="'+moving.id+'" onpointerdown="startSuggestionDrag(event,\''+moving.id+'\')"><span class="grip" aria-hidden="true">⋮⋮</span><span class="grow">'+esc(moving.title)+'</span><span class="placement-duration">'+esc(moving.sub.split(' · ').at(-1))+'</span></div><p class="placement-instruction">Glisser ou toucher un créneau</p></div>':'';
-  return placement+'<div class="calendar'+(moving?' placement-mode':'')+'" role="group" aria-label="Calendrier du 19 au 21 mars"><span class="calendar-month">Mars</span>'+
-    tripDays.map(d=>'<div class="calendar-day'+(d.id==='20'||Object.values(placements).some(x=>x.day===d.id)?' has-event':'')+'">'+d.short+'<strong>'+d.id+'</strong></div>').join('')+
-    '<span class="calendar-period">Séjour</span><div class="calendar-cell calendar-stay-cell"><'+hotelTag+' class="calendar-stay '+(hotelDone?'reserved':'pending')+'"'+(moving?'':' onclick="openTask(\'hotel\')" aria-label="Hébergement du vendredi 19 au dimanche 21 mars, '+(hotelDone?'réservé':'à réserver')+'"')+'>'+I(hotelDone?'check':'trip')+'<span class="grow"><span class="cal-title">Hôtel · 2 nuits</span><span class="calendar-state '+(hotelDone?'confirmed':'')+'">'+(hotelDone?'Réservé':'À réserver')+'</span></span></'+hotelTag+'></div>'+
-    tripPeriods.map(p=>'<span class="calendar-period">'+p.label+'</span>'+tripDays.map(d=>calendarSlot(d.id,p.id)).join('')).join('')+'</div>';
+ const moving=eventById(pendingPlacement),hotelDone=completed.includes('hotel'),hotelTag=moving?'span':'button';
+ const placement=moving?'<div class="placement-bar compact-placement"><div class="placement-chip" data-drag-source="'+moving.id+'" onpointerdown="startSuggestionDrag(event,\''+moving.id+'\')" oncontextmenu="return false"><span class="grip" aria-hidden="true">⋮⋮</span><span class="grow">'+esc(moving.title)+'</span>'+(moving.fixed||isSuggestion(moving.id)?'<span class="placement-duration">'+esc(moving.sub.split(' · ').at(-1))+'</span>':'')+'</div><button class="iconbtn placement-cancel" onclick="cancelPlacement()" aria-label="Annuler le placement">'+I('x')+'</button></div>':'';
+ return placement+'<div class="calendar'+(moving?' placement-mode':'')+'" role="group" aria-label="Calendrier du 19 au 21 mars"><span class="calendar-month">Mars</span>'+
+ tripDays.map(d=>'<div class="calendar-day'+(Object.values(placements).some(x=>x.day===d.id)?' has-event':'')+'">'+d.short+'<strong>'+d.id+'</strong></div>').join('')+
+ '<span class="calendar-period">Séjour</span><div class="calendar-cell calendar-stay-cell"><'+hotelTag+' class="calendar-stay '+(hotelDone?'reserved':'pending')+'"'+(moving?'':' onclick="openTask(\'hotel\')" aria-label="Hébergement du vendredi 19 au dimanche 21 mars, '+(hotelDone?'réservé':'à réserver')+'"')+'>'+I(hotelDone?'check':'trip')+'<span class="grow"><span class="cal-title">Hôtel · 2 nuits</span><span class="calendar-state '+(hotelDone?'confirmed':'')+'">'+(hotelDone?'Réservé':'À réserver')+'</span></span></'+hotelTag+'></div>'+
+ tripPeriods.map(p=>'<span class="calendar-period">'+p.label+'</span>'+tripDays.map(d=>calendarSlot(d.id,p.id)).join('')).join('')+'</div>';
 }
 function romeSummary(){const todo=romeTasks.filter(t=>!completed.includes(t.id)),done=romeTasks.filter(t=>completed.includes(t.id));const task=t=>`<button class="taskrow ${completed.includes(t.id)?'done':''}" onclick="openTask('${t.id}')"><span class="tileicon">${I(completed.includes(t.id)?'check':t.icon)}</span><div class="grow"><div class="label">${t.title}</div><div class="sub">${t.sub}</div></div>${I('chevron','chev')}</button>`;return `<section class="section"><div class="sectionhead"><h2>${todo.length?'À réserver · '+todo.length:'À réserver'}</h2></div><div class="tasklist">${todo.length?todo.map(task).join(''):'<div class="empty">Toutes les réservations sont confirmées.</div>'}</div></section>${done.length?`<section class="section"><div class="sectionhead"><h2>Réservations confirmées</h2></div><div class="tasklist">${done.map(task).join('')}</div></section>`:''}`}
 function announce(msg){$('live-status').textContent=msg}
-function openTask(id){const t=romeTasks.find(t=>t.id===id);if(!t)return;const done=completed.includes(id);showSheet(`<span class="tileicon">${I(t.icon)}</span><div class="grow"><h2>${t.title}</h2><p class="sub">${done?'Réservation confirmée':'À réserver'}</p></div>`,`<div class="card taskdetail"><div class="label">${t.sub}</div><p class="muted">${esc(t.place)}</p><p class="muted">${t.details}</p><p class="muted">Réservation simulée.</p></div><button class="primary" onclick="setTask('${id}',${!done})">${done?'Remettre à réserver':'Marquer comme réservé'}</button>`)}
+function openTask(id){const t=romeTasks.find(t=>t.id===id);if(!t)return;const done=completed.includes(id);showSheet(`<span class="tileicon">${I(t.icon)}</span><div class="grow"><h2>${t.title}</h2><p class="sub">${done?'Réservation confirmée':'À réserver'}</p></div>`,`<div class="card taskdetail"><div class="label">${t.sub}</div><p class="muted">${esc(t.place)}</p><p class="muted">${t.details}</p><p class="muted">Réservation simulée.</p></div><button class="primary" onclick="setTask('${id}',${!done})">${done?'Remettre à réserver':'Marquer comme réservé'}</button>${id==='visit'?'<button class="secondary" onclick="beginPlacement(\'visit\')">Déplacer</button>':''}`)}
 function setTask(id,value){completed=value?[...new Set([...completed,id])]:completed.filter(x=>x!==id);if(!emptyMode){try{localStorage.setItem(storageKey,JSON.stringify(completed))}catch{}}syncRome();closeSheet();render(false);announce(value?'Réservation marquée comme confirmée':'Réservation remise à faire')}
 function openChat(i){currentChat=i;screen='thread';active='assistant';render()}function linkedActivity(){let a=activities.find(x=>x.name===conversations[currentChat].context);if(a)openActivity(a.id)}function launchVPA(){openAssistant()}function openAssistant(ctx,title='Nouvelle conversation'){if(ctx===undefined){ctx=screen==='detail'?activities.find(a=>a.id===selected)?.name:screen==='module'?mod(selected)?.name:''}showSheet(`${I('wave')}<div class="grow"><h2>${esc(title)}</h2><div class="sub">Assistant · simulation UX</div></div>`,`${ctx?`<div class="context">Contexte : ${esc(ctx)}</div>`:''}<div class="bubble">${ctx?'Que souhaitez-vous faire concernant cette activité ?':'Comment puis-je vous aider ?'}</div><div id="messages"></div><form class="compose" onsubmit="mockSend(event)"><input id="draft" aria-label="Votre message" placeholder="Écrire un message…" autocomplete="off"><button aria-label="Envoyer">${I('send')}</button></form><p class="sub">Aucun appel à un LLM, aucune donnée envoyée.</p>`)}function mockSend(e){e.preventDefault();let v=$('draft').value.trim();if(!v)return;$('messages').insertAdjacentHTML('beforeend',`<div class="bubble user">${esc(v)}</div><div class="bubble">Message reçu dans le prototype. La réponse et les actions seront disponibles après intégration du VPA.</div>`);$('draft').value=''}function showSheet(head,body){$('modal').innerHTML=`<div class="overlay" onclick="if(event.target===this)closeSheet()"><section class="sheet" role="dialog" aria-modal="true"><div class="handle"></div><div class="sheethead">${head}<button class="iconbtn" aria-label="Fermer" onclick="closeSheet()">${I('x')}</button></div>${body}</section></div>`}function closeSheet(){$('modal').innerHTML=''}function memorySheet(n){let a=[['À propos de moi','Prénom : Camille','Vit en Île-de-France'],['Mes préférences','Préfère les séjours flexibles','Aime la cuisine italienne','Préfère les trajets en train'],['Mon expérience véhicule','Véhicule récent','ACC expliqué']][n];showSheet(`<div class="grow"><h2>${a[0]}</h2><div class="sub">Exemples fictifs</div></div>`,a.slice(1).map(t=>`<div class="card detailrow"><div class="grow">${t}</div></div>`).join('')+'<div class="note">La gestion réelle des mémoires sera spécifiée ultérieurement.</div>')}document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});render();
 </script></body></html>
