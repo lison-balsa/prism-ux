@@ -1,0 +1,558 @@
+<!doctype html><html lang="fr" data-theme="electric"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f4f6f6"><title>SuperVPA — Studio / comparaison visuelle</title><style>
+:root{--bg:#f6f5f2;--paper:#fff;--ink:#303034;--muted:#777572;--line:#e6e3de;--accent:#70538f;--soft:#eee8f3;--green:#597a68;--shadow:0 12px 40px #27232d0b}*{box-sizing:border-box}body{margin:0;background:#e8e6e2;color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,textarea{font:inherit}button{cursor:pointer;color:inherit}button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}button{border:0;background:none;text-align:left}svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;flex:none}.shell{max-width:440px;margin:auto;background:var(--bg);height:100dvh;min-height:450px;display:flex;flex-direction:column;position:relative;overflow:hidden;box-shadow:0 0 70px #27232d12}.top{padding: max(16px,env(safe-area-inset-top)) 22px 10px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-size:24px;font-weight:730;letter-spacing:-1.3px}.brand b{color:var(--accent)}.iconbtn{width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;background:var(--paper)}.headleft{display:flex;align-items:center;gap:10px}.headleft .iconbtn{width:34px;height:34px}.main{overflow:auto;flex:1;padding:8px 22px 28px;scrollbar-width:thin}.eyebrow{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}.status{font-size:12px;color:var(--green);display:flex;align-items:center;gap:6px}.dot{width:7px;height:7px;background:var(--green);border-radius:50%}h1{font-size:29px;letter-spacing:-1.1px;line-height:1.12;margin:12px 0 6px;font-weight:650}h2{font-size:17px;letter-spacing:-.3px;margin:0;font-weight:650}p{margin:0}.muted{color:var(--muted);font-size:13px}.section{margin-top:24px}.sectionhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:11px;gap:8px}.link{color:var(--accent);font-size:12px;font-weight:650;padding:5px 0}.card{background:var(--paper);border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow)}.project{width:100%;display:flex;gap:13px;align-items:center;padding:13px}.tileicon{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;flex:none;background:var(--soft);color:var(--accent)}.grow{flex:1;min-width:0}.label{font-weight:650;font-size:14px}.sub{color:var(--muted);font-size:12px;margin-top:3px}.chev{color:#99958f;width:16px;height:16px}.tag{display:inline-flex;font-size:10px;color:var(--accent);background:var(--soft);padding:3px 7px;border-radius:6px;margin-top:7px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.module{min-height:111px;padding:13px;display:flex;flex-direction:column;align-items:flex-start;gap:8px;position:relative}.module .tileicon{width:35px;height:35px;border-radius:10px}.module .tileicon svg{width:19px;height:19px}.module .label{line-height:1.2}.module .sub{font-size:11px;margin:0}.terracotta{background:#f4e7de;color:#9c6246}.sage{background:#e5eee7;color:#55725d}.stone{background:#ebe9e3;color:#736c5c}.chatrow{display:flex;align-items:center;width:100%;gap:11px;padding:12px 0}.chatrow+.chatrow{border-top:1px solid var(--line)}.chatrow svg{color:var(--muted)}.assistantbar{display:flex;align-items:center;gap:10px;border:1px solid #e0d5e9;background:#f0eaf5;border-radius:14px;padding:11px 13px;width:100%;margin-top:22px}.assistantbar .tileicon{background:#e3d6ef;width:34px;height:34px}.assistantbar .label{font-size:13px}.nav{border-top:1px solid var(--line);padding:7px 10px max(9px,env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(4,1fr);background:#fff;gap:2px}.nav button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 0;font-size:10px;color:var(--muted);border-radius:12px}.nav button.active{color:var(--accent);font-weight:700;background:#f3eef7}.nav svg{width:21px;height:21px}.stack{display:grid;gap:10px}.primary{background:var(--ink);color:white;border-radius:12px;padding:12px 15px;text-align:center;font-weight:650;width:100%}.secondary{border:1px solid var(--line);border-radius:12px;padding:11px 13px;background:white;text-align:center;width:100%}.tabs{display:flex;gap:6px;overflow:auto;margin:16px 0}.tabs button{white-space:nowrap;border:1px solid var(--line);background:white;border-radius:20px;padding:7px 12px;font-size:12px}.tabs .sel{background:var(--ink);border-color:var(--ink);color:#fff}.hero{padding:18px;background:#e9e3ed;border-radius:20px;margin-top:12px}.hero h1{font-size:28px}.hero .muted{color:#6e6176}.statgrid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}.stat{padding:13px}.stat strong{font-size:22px;letter-spacing:-.5px;display:block}.detailrow{padding:14px;display:flex;align-items:center;gap:12px;width:100%}.detailrow+.detailrow{border-top:1px solid var(--line)}.note{padding:12px;border:1px dashed #d5d0c8;border-radius:12px;color:var(--muted);font-size:12px;margin-top:18px}.overlay{position:absolute;inset:0;background:#26222e55;z-index:5;display:flex;align-items:flex-end}.sheet{background:var(--paper);border-radius:24px 24px 0 0;width:100%;padding:14px 20px max(20px,env(safe-area-inset-bottom));max-height:85%;overflow:auto;box-shadow:0 -10px 40px #24202b18}.handle{width:32px;height:4px;background:#d6d2d6;border-radius:4px;margin:0 auto 15px}.sheethead{display:flex;align-items:center;gap:10px;margin-bottom:15px}.context{font-size:12px;background:var(--soft);color:var(--accent);padding:9px 12px;border-radius:10px;margin:10px 0}.bubble{background:#f2f1ef;padding:12px;border-radius:13px;margin:10px 0;font-size:14px}.bubble.user{background:var(--soft);margin-left:24px}.compose{display:flex;gap:8px;margin-top:14px}.compose input{min-width:0;flex:1;border:1px solid var(--line);border-radius:12px;padding:10px}.compose button{background:var(--ink);color:white;border-radius:12px;padding:10px}.compose button svg{width:19px;height:19px}.empty{border:1px dashed var(--line);border-radius:15px;padding:16px;color:var(--muted);font-size:13px}.switch{width:34px;height:20px;border-radius:12px;background:#d2cfcb;position:relative;flex:none}.switch.on{background:var(--green)}.switch:after{content:'';position:absolute;top:3px;left:3px;width:14px;height:14px;border-radius:50%;background:#fff}.switch.on:after{left:17px}.desktopnote{display:none}@media(min-width:700px){body{display:grid;place-items:center;min-height:100dvh}.shell{height:min(900px,94dvh);width:440px;border-radius:28px}.desktopnote{display:block;position:fixed;left:24px;bottom:22px;font-size:12px;color:#77716d;max-width:210px}}@media(prefers-reduced-motion:no-preference){.sheet{animation:rise .18s ease-out}@keyframes rise{from{transform:translateY(25px);opacity:.5}to{transform:none;opacity:1}}}
+
+:root{--bg:#f8f8f7;--paper:#fff;--ink:#303034;--muted:#69696c;--line:#e6e5e3;--accent:#70538f;--soft:#eee8f3;--shadow:none}body{background:#e8e7e5}.shell{max-width:430px;min-height:0}.top{padding: max(14px,env(safe-area-inset-top)) 20px 10px;flex-shrink:0}.brand{font-size:21px;letter-spacing:-.7px}.main{min-height:0;padding:4px 20px 88px;scrollbar-width:none}.main::-webkit-scrollbar{display:none}.nav{flex-shrink:0;padding:7px 10px max(11px,env(safe-area-inset-bottom));}.nav button.active{background:none}.nav button{font-size:11px}.section{margin-top:22px}.sectionhead{margin-bottom:10px}h1{font-size:32px;margin:9px 0 5px}h2{font-size:17px}.card{box-shadow:none}.homegrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.feature{grid-column:1/-1;background:#ede8e2;border-radius:20px;overflow:hidden;padding:0;display:block;width:100%;text-align:left}.feature > svg{display:block;width:100%;height:100px;stroke:none}.featurecopy .chev{width:16px;height:16px;flex:none}.featurecopy{padding:13px 15px 15px;display:flex;align-items:center;gap:8px}.featurecopy .label{font-size:18px;letter-spacing:-.4px}.personal{min-height:108px;padding:12px;border-radius:16px;background:#fff;display:flex;flex-direction:column;align-items:flex-start;gap:6px;border:1px solid var(--line);width:100%}.personal .tileicon{width:32px;height:32px;border-radius:10px}.personal .tileicon svg{width:18px;height:18px}.personal .label{font-size:14px}.personal .sub{line-height:1.35;margin:0}.addactivity{margin-top:11px;display:flex;align-items:center;justify-content:center;gap:7px;width:100%;border:1px solid var(--line);border-radius:13px;padding:9px 12px;font-weight:600;color:var(--accent);font-size:13px;background:transparent}.addactivity svg{width:17px;height:17px}.fab{position:absolute;bottom:calc(76px + env(safe-area-inset-bottom,0px));right:18px;z-index:3;display:grid;place-items:center;width:53px;height:53px;border-radius:50%;background:var(--accent);color:white;box-shadow:0 4px 14px #392a5a35;text-align:center}.fab svg{width:26px;height:26px}.project .sub{font-size:12px}.chatrow{padding:10px 0}.thread{display:flex;flex-direction:column;min-height:100%}.thread .compose{margin-top:auto;padding-top:20px}.thread .bubble{max-width:92%}.thread .bubble.user{align-self:flex-end}.thread .sub{margin-top:9px}.desktopnote{display:none}@media(min-width:560px){body{display:grid;place-items:center;min-height:100dvh}.shell{width:390px;max-width:none;height:844px;min-height:0;border-radius:30px;zoom:var(--preview-scale,1);box-shadow:0 10px 45px #28232e20;border:1px solid #d5d3d0}.desktopnote{display:none}}@media(max-width:559px){.shell{height:100dvh;width:100%;border-radius:0}.fab{bottom:calc(76px + env(safe-area-inset-bottom,0px))}}@media(max-height:500px) and (max-width:559px){.fab{bottom:66px}}
+
+/* Base – light surfaces, restrained color, clear zones */
+:root{--bg:#f0f1f3;--paper:#fff;--ink:#303034;--muted:#666970;--line:#e4e6e9;--accent:#604d75;--soft:#ece8f0;--green:#466a54;--shadow:0 3px 14px #242b3710}
+body{background:#e5e7ea}.shell{background:var(--bg)}.top{padding: max(14px,env(safe-area-inset-top)) 20px 10px}.brand{font-weight:560;font-size:19px;letter-spacing:-.4px}.brand b{color:inherit;font-weight:650}.iconbtn{width:44px;height:44px;background:white;border:0;box-shadow:0 1px 5px #3030340c}.headleft .iconbtn{width:44px;height:44px}.headleft{min-width:0}.headleft .brand{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}h1{font-size:32px;font-weight:560;letter-spacing:-1.1px}h2{font-weight:620;font-size:16px;letter-spacing:-.2px}.section{margin-top:24px}.sectionhead{margin-bottom:10px}.main{padding-top:8px}.label{font-weight:600;font-size:15px}.muted,.sub{color:var(--muted);font-size:13px}.link{font-weight:600;font-size:13px;min-height:44px}.card,.personal,.feature,.hero{border:0;border-radius:20px;box-shadow:var(--shadow);background:#fff}.hero{padding:17px;margin-top:8px}.hero h1{font-size:27px}.hero .muted{color:var(--muted)}.tileicon,.sage,.terracotta,.stone{background:#eff0f2;color:#474951}.personal{min-height:120px;padding:14px;gap:7px}.personal .tileicon{width:37px;height:37px}.personal .label{font-size:15px}.personal .sub{font-size:13px}.feature{padding:17px;display:grid;gap:16px}.featuretop{display:flex;align-items:center;justify-content:space-between;gap:8px}.featurecopy{padding:0;align-items:center}.featurecopy .label{font-size:22px;font-weight:560;letter-spacing:-.6px}.featurecopy .sub{font-size:13px}.featurefoot{display:flex;gap:10px;align-items:center;color:var(--muted);font-size:13px;padding:11px 0 0;border-top:1px solid var(--line)}.featurefoot strong{font-size:22px;color:var(--ink);font-weight:550;line-height:1}.addactivity{min-height:48px;border:0;background:#e6e7ea;color:var(--ink);border-radius:16px;font-size:14px}.chatrow{min-height:66px;padding:13px 10px}.chatrow+.chatrow{border-top:1px solid var(--line)}.nav{background:#fcfcfd;border:0;box-shadow:0 -1px 12px #242b3708}.nav button{min-height:52px;font-weight:500}.nav button.active{color:var(--accent);font-weight:650}.nav button.active svg{stroke-width:2}.fab{background:#3c3942;width:54px;height:54px;box-shadow:0 5px 16px #30303426}.tabs{gap:7px;margin:17px 0;scrollbar-width:none}.tabs button{background:#e5e7eb;border:none;min-height:44px;font-size:13px;padding:9px 13px}.tabs .sel{background:#38373c;color:white}.stat{padding:16px}.stat strong{font-size:27px;font-weight:550}.detailrow{min-height:60px;padding:14px}.tasklist{display:grid;gap:9px}.taskrow{display:flex;gap:12px;align-items:center;padding:15px;width:100%;text-align:left}.taskrow .label{line-height:1.35}.taskrow .sub{margin-top:5px}.taskrow .tileicon{width:42px;height:42px}.taskrow.done .tileicon{color:var(--green);background:#e7f0e9}.taskrow .chev{margin-left:auto}.taskstatus{font-size:13px;color:var(--muted);margin:7px 0 3px}.primary,.secondary{min-height:48px;border-radius:14px}.secondary{margin-top:9px}.sheet{background:var(--bg)}.sheet .card{padding:14px;margin:12px 0}.sheet p{line-height:1.5}.sheet .label{font-size:15px}.taskdetail{display:grid;gap:8px}.empty{background:#fff;border:0}.note{border-color:var(--line)}
+
+
+
+/* V0.6 – crisp mobile surfaces, saturated petrol accent, semantic status colors */
+:root{--bg:#f4f6f6;--paper:#fff;--ink:#212c31;--muted:#515e64;--line:#d5dfe0;--accent:#096b68;--soft:#dcefeb;--green:#226044;--shadow:none;--pending:#85561d;--pending-bg:#fbedd8}
+body{background:#e5e9e9}.shell{background:var(--bg)}.top{padding: max(14px,env(safe-area-inset-top)) 20px 10px}.brand{font-weight:620;letter-spacing:-.45px}.brand b{color:inherit}.iconbtn,.headleft .iconbtn{background:transparent;border:0;border-radius:6px;box-shadow:none;width:44px;height:44px;color:var(--ink)}.iconbtn:active{background:#e1e9e9}.main{padding-top:6px}.nav,.main,.top{font-variant-numeric:tabular-nums}h1{font-weight:580;letter-spacing:-.9px}h2{font-weight:600;letter-spacing:-.3px}.label{font-weight:580;font-size:15px;color:var(--ink)}.muted,.sub{color:var(--muted)}.sectionhead h2{color:var(--ink)}.link{color:var(--accent);font-weight:600}.card,.hero,.personal{background:var(--paper);border:1px solid var(--line);box-shadow:none;border-radius:8px}.tileicon,.sage,.terracotta,.stone,.personal .tileicon,.personal .tileicon.sage{background:var(--soft);color:var(--accent);border:0;border-radius:6px}.tileicon svg{stroke-width:1.55}.feature{background:#175c59;border:0;border-radius:9px;color:white;gap:12px;padding:17px;box-shadow:none}.feature .tileicon{background:#ffffff24;color:#edf9f6;width:36px;height:36px;border-radius:5px}.feature .chev{color:#d8f1ed}.featurecopy .label{font-weight:580;font-size:22px;color:white;letter-spacing:-.4px}.featurecopy .sub,.featurefoot{color:#d7eeeb}.featurefoot{border-top-color:#ffffff30;padding-top:10px}.featurefoot strong{font-size:25px;font-weight:580;color:white}.personal{min-height:110px;padding:13px;border-radius:8px}.personal .tileicon{width:37px;height:37px}.personal .label{font-weight:580}.addactivity{background:transparent;border:1px solid #aebfc0;color:var(--accent);font-weight:600;border-radius:6px}.fab{background:var(--accent);color:white;box-shadow:0 3px 8px #173a3a29}.nav{background:#fff;border-top:1px solid var(--line);box-shadow:none;gap:0;padding:0 8px max(9px,env(safe-area-inset-bottom))}.nav button{color:#566269;min-height:56px;padding:7px 0 5px;border-radius:0;border-top:3px solid transparent;gap:4px;font-size:11px}.nav button.active{background:transparent;color:var(--accent);border-top-color:var(--accent);font-weight:650;border-radius:0}.nav button.active svg{stroke-width:1.9}.assistantbar,.assistantbar .tileicon,.context,.bubble.user{background:var(--soft);color:var(--accent);border-color:#c3dfda;border-radius:7px}.bubble{background:#edf1f1;border-radius:8px}.sheet{background:#f8fafa;border-radius:16px 16px 0 0}.sheet .card{background:white;border-radius:8px}.primary{background:var(--accent);color:white;min-height:48px;border-radius:6px}.secondary{border-color:var(--line);border-radius:6px}.tabs button{background:#e6eceb;color:var(--ink);border-radius:6px}.tabs .sel{background:var(--accent);color:white}.compose input,.compose button{border-radius:6px}.compose button{background:var(--accent)}.empty,.note{border-radius:8px}
+.trip-hero{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);padding:15px 15px 15px 17px;border-radius:8px}.trip-title{min-width:0}.trip-hero h1{margin:0 0 7px;font-size:30px;line-height:1.13;font-weight:580;overflow-wrap:anywhere;letter-spacing:-.8px}.trip-hero .muted{color:var(--muted)}.trip-meta{display:flex;align-items:center;gap:6px;font-size:13px;line-height:1.35;flex-wrap:wrap}.trip-meta svg{width:15px;height:15px;color:var(--muted)}.trip-meta-detail{margin:3px 0 0 21px;color:var(--muted);font-size:12px;line-height:1.3}.budget-row{display:flex;flex-direction:column;justify-content:center;align-items:flex-end;text-align:right;gap:2px;min-width:76px;max-width:144px;min-height:65px;padding:8px 11px;background:#f2f6f5;border:1px solid #cfdddb;border-radius:6px;flex-shrink:0}.budget-row:active{background:#dcefeb}.budget-row:focus-visible{outline-offset:3px}.budget-estimate{font-size:25px;line-height:1.18;font-weight:640;letter-spacing:-.7px;display:block;margin:0;font-variant-numeric:tabular-nums;white-space:nowrap}.budget-estimate.within{color:#226044}.budget-estimate.over{color:#ae2932}.budget-target{font-size:13px;color:var(--muted);display:block;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.3}.budget-row .budget-target{text-decoration:none}.trip-tabs{display:grid;grid-template-columns:1fr 1fr;gap:0;border-bottom:1px solid #c9d6d5;background:transparent;margin:12px 0 4px;padding:0;border-radius:0}.trip-tabs button{min-height:48px;border-radius:0;padding:9px 10px;background:transparent;color:#4b5a60;font-size:14px;text-align:center;font-weight:570;border-bottom:3px solid transparent}.trip-tabs button.sel{background:transparent;color:var(--accent);border-bottom-color:var(--accent);font-weight:670;box-shadow:none}.tasklist{gap:0;border:1px solid var(--line);border-radius:8px;background:#fff;overflow:hidden}.tasklist .taskrow{border:0;border-radius:0;box-shadow:none;width:100%;padding:14px 13px}.tasklist .taskrow+.taskrow{border-top:1px solid var(--line)}.taskrow .tileicon{width:37px;height:37px;background:var(--pending-bg);color:var(--pending)}.taskrow.done .tileicon{background:#e1f1e7;color:#226044}.taskrow .label{font-weight:590}.trip-tabs+.section{margin-top:19px}.sectionhead{margin-bottom:8px}.taskrow .sub{font-size:13px}.budget-form label{font-weight:600}.budget-field{display:block;width:100%;border:1px solid #a6bbba;border-radius:6px;background:white;padding:13px;color:var(--ink);font-size:17px;margin:7px 0 15px}.sheet .budget-error{color:#ae2932;min-height:1em;margin-bottom:8px}.budget-edit-summary{display:flex;align-items:center;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);margin-bottom:15px;font-size:14px}.budget-edit-summary strong{font-size:22px;font-weight:600}
+.calendar{--gutter:49px;display:grid;grid-template-columns:var(--gutter) repeat(3,minmax(0,1fr));gap:1px;margin:16px 0 0;padding:0;background:#d5dfe0;border:1px solid #d5dfe0;border-radius:8px;align-items:stretch;overflow:hidden}.calendar-month{display:flex;align-items:center;text-align:left;color:var(--muted);font-size:11px;line-height:1.2;padding:8px 5px;background:#fff}.calendar-day{padding:10px 2px 9px;text-align:center;border-radius:0;background:#fff;color:var(--muted);font-size:11px;font-weight:550;line-height:1.1}.calendar-day strong{display:block;font-size:23px;margin-top:3px;color:var(--ink);font-weight:580;font-variant-numeric:tabular-nums}.calendar-day.has-event{background:#e1efec}.calendar-day.has-event strong{color:var(--accent)}.calendar-period{color:var(--muted);font-size:11px;font-weight:560;line-height:1.25;padding:10px 4px;background:#fff;overflow-wrap:normal}.calendar-stay{grid-column:2/5;min-width:0;display:flex;gap:7px;align-items:center;background:#dcefeb;border:0;border-left:3px solid var(--accent);border-radius:0;padding:10px 8px;text-align:left;width:100%;min-height:46px;color:#24534f}.calendar-stay svg{width:17px;height:17px}.calendar-stay .cal-title{font-size:12px;font-weight:600}.calendar-event,.calendar-empty{min-width:0;min-height:83px;padding:9px 6px;border-radius:0;background:#fff;border:0;color:var(--ink);text-align:left;overflow-wrap:break-word}.calendar-event{display:flex;flex-direction:column;justify-content:flex-start;gap:4px;background:#e1efec;border-left:3px solid #4f9b93;color:#204d49}.calendar-event.fixed{background:#f9ecd8;border-left:3px solid #b6782e;padding:9px 6px;color:#66451e}.calendar-event.fixed.reserved{background:#e0f0e5;border-left-color:#3a8057;color:#24513a}.calendar-time{font-size:15px;font-weight:650;letter-spacing:-.3px;line-height:1.15;white-space:nowrap;font-variant-numeric:tabular-nums}.cal-title{font-size:12px;font-weight:570;line-height:1.3}.calendar-state{font-size:10px;font-weight:600;line-height:1.2;color:#536565}.calendar-event.fixed:not(.reserved) .calendar-state{color:var(--pending)}.calendar-state.confirmed{color:#226044}.calendar-event:active,.calendar-stay:active{filter:brightness(.96)}.calendar-empty{background:#fff}.calendar-end{height:3px;grid-column:1/5}.status-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:-1px;padding:0;border:0}
+@media(min-width:400px){.calendar{--gutter:53px}.calendar-event,.calendar-empty{min-height:90px;padding:9px 7px}.cal-title{font-size:13px}.calendar-state{font-size:11px}}
+@media(max-width:359px){.main{padding-left:14px;padding-right:14px}.trip-hero{padding:12px;gap:8px}.budget-row{min-width:67px;padding:7px 9px}.budget-estimate{font-size:22px}.trip-hero h1{font-size:25px}.calendar{--gutter:43px}.calendar-period{font-size:10px;padding-left:3px}.calendar-time{font-size:13px}.calendar-event,.calendar-empty,.calendar-event.fixed{padding:7px 4px}.cal-title{font-size:11px}}
+
+/* V0.7 – compact featured tile, unframed lists, content-sized calendar events */
+.feature{padding:14px;gap:10px;min-height:0}
+.featurecopy{gap:10px}
+.featurecopy .label{font-size:19px;line-height:1.2;letter-spacing:-.4px}
+.featurecopy .sub{font-size:12px;line-height:1.35;margin-top:3px}
+.feature .tileicon{width:34px;height:34px}
+.featurefoot{padding-top:8px;gap:7px;line-height:1.25;font-size:12px}
+.featurefoot strong{font-size:20px;line-height:1.1}
+.featurefoot svg{width:17px;height:17px}
+.feature:focus-visible{outline-offset:3px}
+.tasklist{border:0;border-radius:0;background:transparent;overflow:visible}
+.tasklist .taskrow{background:transparent;padding:10px 2px;gap:10px;min-height:54px}
+.tasklist .taskrow+.taskrow{border-top:1px solid var(--line)}
+.tasklist .taskrow:active{background:#e5eceb}
+.tasklist .taskrow:focus-visible{outline-offset:0;border-radius:4px}
+.tasklist .taskrow .tileicon{width:30px;height:36px;border-radius:0;background:transparent;color:var(--pending)}
+.tasklist .taskrow.done .tileicon{background:transparent;color:var(--green)}
+.tasklist .taskrow .label{font-weight:590}
+.tasklist .taskrow .sub{margin-top:3px}
+.tasklist .taskrow .chev{color:#657579}
+.tasklist .empty{background:transparent;padding:8px 0}
+.calendar{align-items:stretch;grid-auto-rows:auto}
+.calendar-day.has-event{background:white}
+.calendar-day{padding:8px 2px 7px}
+.calendar-day strong{font-size:21px}
+.calendar-period{padding:10px 4px;display:flex;align-items:flex-start;color:var(--muted)}
+.calendar-cell,.calendar-cell.calendar-empty{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;min-width:0;min-height:0;padding:4px;background:white}
+.calendar .calendar-event,.calendar .calendar-event.fixed{width:100%;height:auto;min-height:0;padding:5px 5px;gap:2px;border-radius:4px;border-left-width:2px;margin:0}
+.calendar button.calendar-event{min-height:44px}
+.calendar-stay-cell{grid-column:2/5}
+.calendar .calendar-stay{grid-column:auto;min-height:44px;padding:5px 8px;gap:6px;border-radius:4px;border-left-width:2px}
+.calendar .calendar-stay.pending{background:#f9ecd8;border-left-color:#b6782e;color:#66451e}
+.calendar-stay.pending .calendar-state{color:var(--pending)}
+.calendar-time{font-size:14px;line-height:1.2}
+.cal-title{font-size:12px;line-height:1.25}
+.calendar-state{font-size:10px;line-height:1.25}
+@media(min-width:400px){.cal-title{font-size:13px}.calendar-state{font-size:11px}}
+@media(max-width:359px){.featurecopy .label{font-size:17px}.featurecopy .sub{font-size:11px}.calendar-cell,.calendar-cell.calendar-empty{padding:3px}.calendar .calendar-event,.calendar .calendar-event.fixed{padding:5px 3px}.cal-title{font-size:11px}.calendar-time{font-size:13px}}
+
+/* V0.8 – budget typographique et carte du séjour */
+.trip-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+.budget-row{position:relative;background:transparent;border:0;border-radius:4px;padding:8px 14px 8px 0;gap:3px;min-height:65px;min-width:78px;max-width:145px}
+.budget-estimate{font-size:23px;font-weight:630;line-height:1.15;letter-spacing:-.7px}
+.budget-target{font-size:12px;line-height:1.3}
+.budget-chevron{position:absolute;width:12px;height:12px;right:-2px;top:calc(50% - 6px);color:var(--muted)}
+.budget-row:active{background:#edf4f2}
+.trip-map-panel{position:relative;margin:14px 0 0;background:#e6eeed;border-radius:8px;border:1px solid var(--line);overflow:hidden;isolation:isolate}
+.trip-map{height:clamp(240px,43vh,335px);width:100%;background:#e2ebea;z-index:0}
+.map-status{position:absolute;top:9px;left:48px;right:9px;z-index:2;background:#fffffff0;color:var(--muted);padding:7px 9px;border-radius:4px;font-size:12px;pointer-events:none}
+.map-status[hidden]{display:none}
+.trip-map .leaflet-control-zoom a{width:34px;height:34px;line-height:34px;color:var(--ink)}
+.trip-map .leaflet-control-zoom{border:1px solid var(--line);box-shadow:0 1px 5px #273e3920}
+.trip-map .leaflet-control-attribution{font-size:10px;background:#ffffffdb;max-width:100%;white-space:normal}
+.trip-map .leaflet-popup-content-wrapper{border-radius:8px}
+.trip-map .leaflet-popup-content{margin:12px 15px;line-height:1.35}
+.place-popup .label{font-size:14px;display:block}
+.popup-title{display:flex;align-items:center;justify-content:space-between;gap:5px;width:100%;padding:4px 0;min-height:38px}
+.place-popup .sub{font-size:11px;margin-top:3px}
+.place-popup .place-state{display:block;margin-top:8px;text-align:left}
+.trip-pin{background:transparent;border:0}
+.map-pin{width:30px;height:30px;display:grid;place-items:center;transform:rotate(-45deg);border-radius:50% 50% 50% 0;border:2px solid #fff;box-shadow:0 2px 6px #203b3d55;color:#fff}
+.map-pin svg{width:16px;height:16px;transform:rotate(45deg);stroke-width:2}
+.map-pin.pending,.map-dot.pending{background:#95601e}
+.map-pin.reserved,.map-dot.reserved{background:#226044}
+.map-pin.planned,.map-dot.planned{background:#096b68}
+.map-legend{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;padding:9px 1px 12px;color:var(--muted);font-size:11px}
+.map-legend span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.map-dot{display:inline-block;width:8px;height:8px;border-radius:50%;flex:none}
+.place-list{display:grid;gap:0}
+.place-row{display:flex;align-items:center;gap:8px;min-height:58px;padding:9px 1px;width:100%}
+.place-row+.place-row{border-top:1px solid var(--line)}
+.place-row:active{background:#e5eceb}
+.place-row .label,.place-row .sub{display:block}
+.place-row .sub{font-size:12px;line-height:1.3}
+.place-symbol{width:29px;height:32px;display:grid;place-items:center;flex:none}
+.place-symbol svg{width:19px;height:19px}
+.place-state{font-size:11px;font-weight:600;white-space:nowrap;text-align:right}
+.place-state.pending,.place-symbol.pending{color:var(--pending)}
+.place-state.reserved,.place-symbol.reserved{color:var(--green)}
+.place-state.planned,.place-symbol.planned{color:var(--accent)}
+.place-row .chev{width:13px;height:13px}
+@media(max-width:359px){.budget-estimate{font-size:21px}.budget-row{min-width:65px}.place-state{font-size:10px}.place-row{gap:5px}.place-row .label{font-size:14px}}
+
+/* V0.9 – carte intégrée et exploration des suggestions */
+.trip-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.trip-map-section{margin-top:20px}
+.trip-map-section .sectionhead{margin-bottom:8px}
+.trip-map-panel{margin-top:0;border-radius:7px;background:#edf0ef}
+.trip-map{height:clamp(235px,36vh,290px);background:#edf0ef}
+.trip-map .maplibregl-ctrl-top-left .maplibregl-ctrl{margin:8px}
+.trip-map .maplibregl-ctrl-group{box-shadow:0 1px 5px #273e3920;border:1px solid var(--line);border-radius:5px}
+.trip-map .maplibregl-ctrl-group button{width:32px;height:32px}
+.trip-map .maplibregl-ctrl-attrib{font-size:9px;white-space:normal;line-height:1.2;background:#ffffffdf;padding:2px 3px}
+.trip-map .maplibregl-popup-content{border-radius:7px;padding:13px 15px;box-shadow:0 2px 12px #203b3d25}
+.trip-map .maplibregl-popup-close-button{font-size:17px;color:var(--muted);right:4px;top:2px;min-width:24px;min-height:24px;text-align:center}
+.trip-map .quiet-osm-tiles{filter:grayscale(.95) contrast(.78) brightness(1.16);opacity:.64!important}
+.trip-marker{padding:2px;display:grid;place-items:center;width:40px;height:42px;border:0;background:transparent;overflow:visible}
+.trip-pin{display:grid;place-items:center}
+.map-pin{width:34px;height:34px;border-width:2px;box-shadow:0 2px 6px #203b3d45}
+.map-pin svg{width:17px;height:17px}
+.map-pin.suggestion{transform:none;position:relative;background:#fff;color:#6b4c91;border:2px solid #6b4c91;border-radius:50%;font-weight:680;font-size:15px;width:28px;height:28px;box-shadow:0 2px 6px #203b3d28}
+.map-pin.suggestion.is-selected{background:#6b4c91;color:white;border:2px solid white;width:35px;height:35px;font-size:17px;box-shadow:0 0 0 2px #6b4c91,0 2px 8px #203b3d40}
+.suggestion-section{margin-top:18px}
+.suggestion-section .sectionhead{margin-bottom:5px}
+.suggestion-item+.suggestion-item{border-top:1px solid var(--line)}
+.suggestion-row{width:100%;display:flex;align-items:center;gap:10px;padding:10px 2px;min-height:58px}
+.suggestion-row .label,.suggestion-row .sub{display:block}
+.suggestion-row .sub{font-size:12px}
+.suggestion-number{display:grid;place-items:center;flex:none;width:29px;height:29px;border:1.5px solid #6b4c91;border-radius:50%;color:#6b4c91;background:#fff;font-size:14px;font-weight:650}
+.suggestion-item.selected{background:#eeebf4;border-left:2px solid #6b4c91;border-radius:4px;padding-left:6px}
+.suggestion-item.selected .suggestion-number{background:#6b4c91;color:white}
+.suggestion-item.selected .suggestion-row .chev{transform:rotate(90deg);color:#6b4c91}
+.suggestion-detail{padding:0 18px 12px 41px;color:var(--ink);font-size:13px;line-height:1.4}
+.suggestion-detail[hidden]{display:none}
+.suggestion-detail .sub{font-size:11px;margin-top:6px}
+.popup-description{font-size:12px;margin-top:6px}
+
+/* V0.10 – ajout et déplacement des suggestions dans les créneaux flexibles */
+.suggestion-add{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;margin-top:8px;padding:8px 13px;border-radius:5px;background:#096b68;color:white;font-size:13px;font-weight:600;text-align:center}
+.suggestion-add svg{width:16px;height:16px;stroke-width:2}
+.popup-add{min-height:36px;margin-top:5px;padding:5px 9px;font-size:12px}
+.placement-bar{margin-top:14px;padding:10px 12px 9px;background:#eeebf4;border-left:3px solid #6b4c91;border-radius:5px}
+.placement-heading{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:650;color:#5e4383}
+.placement-heading .placement-cancel{width:40px;height:36px;margin:-8px -8px -2px 0;color:#5e4383}
+.placement-chip{display:flex;align-items:center;gap:8px;background:#6b4c91;color:white;padding:10px 9px;min-height:46px;border-radius:5px;margin:6px 0 7px;font-size:14px;font-weight:600;touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab}
+.placement-chip:active,[data-drag-source]:active{cursor:grabbing}
+.grip{font-size:21px;line-height:1;font-weight:600;letter-spacing:-4px;margin-right:3px;flex:none}
+.placement-duration{font-size:11px;font-weight:500;white-space:nowrap;color:#f5eefc}
+.placement-instruction{font-size:12px;color:#5c4972}
+.placement-bar+.calendar{margin-top:10px}
+.calendar .calendar-cell{gap:4px}
+.calendar .calendar-stay .cal-title,.calendar .calendar-stay .calendar-state{display:block}
+.calendar .calendar-slot-target{border:0;border-radius:0;background:#f8f6fc;box-shadow:inset 0 0 0 1px #cbbfda;min-height:44px;text-align:left;cursor:pointer}
+.calendar .calendar-slot-target:hover,.calendar .calendar-slot-target:focus-visible{background:#ece6f6;box-shadow:inset 0 0 0 2px #6b4c91;outline:0}
+.calendar-slot-target .slot-plus{display:flex;align-items:center;justify-content:center;color:#6b4c91;min-height:25px;flex:1}
+.slot-plus svg{width:15px;height:15px;stroke-width:1.75}
+.calendar .calendar-event.placed-event{background:#dcefeb;color:#24534f;border-left:2px solid #096b68;touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab}
+.calendar .calendar-event.moving-event{opacity:.42;border-left-style:dashed}
+.calendar.is-dragging .calendar-cell[data-day]{background:#f8f6fc;box-shadow:inset 0 0 0 1px #cbbfda}
+.calendar .calendar-cell.drop-hot{background:#e8dff5!important;box-shadow:inset 0 0 0 2px #6b4c91!important}
+[data-drag-source].is-source{opacity:.48}
+.drag-ghost{position:fixed;z-index:2000;pointer-events:none;transform:translate(-50%,calc(-100% - 13px));max-width:180px;padding:9px 12px;border-radius:5px;background:#6b4c91;color:white;font-size:13px;font-weight:650;box-shadow:0 6px 20px #21153445;line-height:1.3}
+
+/* V0.11 – ordre intrajournalier, appui long et suggestions compactes */
+.compact-placement{display:flex;align-items:center;gap:6px;padding:0;border:0;background:transparent;margin-top:12px}
+.compact-placement .placement-chip{flex:1;min-width:0;margin:0;padding:9px 10px;min-height:44px}
+.compact-placement .placement-cancel{flex:none;width:44px;height:44px;margin:0;color:#6b4c91;background:transparent}
+.compact-placement .placement-duration{font-size:11px}
+.compact-placement+.calendar{margin-top:9px}
+.calendar .calendar-slot-target{display:flex;flex-direction:column;justify-content:flex-start;background:#f8f6fc;box-shadow:inset 0 0 0 1px #ded4ea;padding:3px;gap:3px}
+.calendar .calendar-slot-target:hover{background:#f8f6fc;box-shadow:inset 0 0 0 1px #ded4ea}
+.calendar .slot-insert{position:relative;display:grid;place-items:center;flex:none;width:100%;height:28px;min-height:28px;padding:0;border:0;color:#6b4c91;border-radius:3px;background:#f1edf7}
+.calendar .slot-insert.is-empty{flex:1;min-height:44px}
+.calendar .slot-insert:active,.calendar .slot-insert:focus-visible{background:#e5d9f3;outline:1px solid #6b4c91;outline-offset:-1px}
+.slot-insert svg{width:15px;height:15px;stroke-width:1.75}
+.calendar .placement-disabled{background:#f4f4f4}
+.calendar button.calendar-event[data-drag-source]{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:grab}
+.calendar .calendar-event[data-event-id]{position:relative}
+.calendar .calendar-event.drop-before::before,.calendar .calendar-event.drop-after::after{content:'';position:absolute;left:0;right:0;height:3px;background:#6b4c91;border-radius:3px;z-index:2;pointer-events:none}
+.calendar .calendar-event.drop-before::before{top:-3px}
+.calendar .calendar-event.drop-after::after{bottom:-3px}
+.calendar .slot-insert.drop-insert{background:#e1d3f0;box-shadow:inset 0 0 0 2px #6b4c91}
+.calendar .calendar-cell.drop-hot{background:#f0eaf8!important;box-shadow:inset 0 0 0 1px #b49bce!important}
+.calendar .calendar-cell.drop-empty{box-shadow:inset 0 0 0 2px #6b4c91!important}
+.map-suggestion-add{display:grid;place-items:center;width:40px;height:40px;padding:0;border:0;border-radius:6px;color:#fff;background:#096b68}
+.map-suggestion-add svg{width:23px;height:23px;stroke-width:2}
+.trip-map .suggestion-map-popup .maplibregl-popup-content,.trip-map .suggestion-map-popup .leaflet-popup-content-wrapper{padding:3px;border-radius:7px;box-shadow:0 2px 6px #203b3d25}
+.trip-map .suggestion-map-popup .leaflet-popup-content{margin:0;width:40px!important}
+.trip-map .suggestion-map-popup .maplibregl-popup-tip{border-top-color:white}
+/* Studio visual comparison — only this separate preview page */
+:root{
+ --bg:#f4f6fb;--paper:#fff;--ink:#17202e;--muted:#495567;--line:#dce1ea;
+ --accent:#0049f5;--soft:#e6eeff;--feature:#0049f5;--feature-ink:#fff;
+ --highlight:#ffdb27;--highlight-ink:#272100;--category-a:#0049f5;--category-a-bg:#e9efff;
+ --category-b:#725200;--category-b-bg:#fff2b0;--category-c:#0049f5;--category-c-bg:#e6eeff;
+ --event-a:#0640ba;--event-a-bg:#e0eaff;--event-b:#674700;--event-b-bg:#ffed9d;--event-c:#143f95;--event-c-bg:#e3edff;
+ --green:#17663f;--pending:#795000;--pending-bg:#fff2c4;--shadow:none;
+}
+:root[data-theme="chromatic"]{
+ --bg:#f6f5f8;--paper:#fff;--ink:#23212a;--muted:#555260;--line:#e1dce7;
+ --accent:#6031df;--soft:#eee7ff;--feature:#6031df;
+ --highlight:#fd572c;--highlight-ink:#21130b;
+ --category-a:#6031df;--category-a-bg:#ece5ff;--category-b:#a82d10;--category-b-bg:#ffeadf;--category-c:#096344;--category-c-bg:#ddf6e8;
+ --event-a:#5a2ccc;--event-a-bg:#eee5ff;--event-b:#ae3615;--event-b-bg:#ffe4d5;--event-c:#087246;--event-c-bg:#daf5e5;
+}
+:root[data-theme="graphite"]{
+ --bg:#f1f0ee;--paper:#fff;--ink:#27262b;--muted:#58535e;--line:#dedbdc;
+ --accent:#6e2ce7;--soft:#ede3ff;--feature:#303034;--feature-ink:#fff;
+ --highlight:#ff7b12;--highlight-ink:#251305;
+ --category-a:#6e2ce7;--category-a-bg:#ebdfff;--category-b:#87420c;--category-b-bg:#ffe5cb;--category-c:#574e5c;--category-c-bg:#e9e5e9;
+ --event-a:#6731c8;--event-a-bg:#eee1ff;--event-b:#8a400a;--event-b-bg:#ffe3cb;--event-c:#4d4355;--event-c-bg:#ebe5ef;
+}
+body{background:#e8e9ed;color:var(--ink)}
+.shell{background:var(--bg)}
+.studio-themebar{padding:max(9px,env(safe-area-inset-top)) 14px 8px;background:#1f2025;color:#fff;flex:none;display:flex;flex-direction:column;gap:6px;border-bottom:1px solid #fff2}
+.studio-themebar .studio-label{display:flex;align-items:center;justify-content:space-between;font-size:10px;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:#d9d9e1}
+.theme-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.theme-choices button{color:#e8e8ed;background:#33343a;border:1px solid #41434b;min-height:37px;text-align:center;padding:5px 3px;border-radius:4px;font-size:11px;font-weight:650;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:5px}
+.theme-choices button[aria-pressed=true]{background:white;color:#1e2025;border-color:white}
+.theme-choices button:focus-visible{outline:2px solid #ffdc27;outline-offset:1px}
+.theme-dot{width:9px;height:9px;border-radius:2px;display:inline-block;flex:none}
+.top{padding:10px 20px 4px;background:var(--bg)}
+.brand{font-size:21px;font-weight:720;letter-spacing:-.7px}.brand b{color:var(--accent)}
+h1{font-weight:680;letter-spacing:-1.3px}.main h1{margin-top:10px}
+h2,.sectionhead h2{font-weight:680;letter-spacing:-.4px}
+.label{font-weight:650}.sub,.muted,.taskstatus{color:var(--muted)}
+.card,.hero,.personal,.trip-hero,.module{border-color:var(--line);border-radius:6px;box-shadow:none;background:var(--paper)}
+.feature{background:var(--feature);color:var(--feature-ink);border-radius:6px;position:relative;overflow:hidden;padding:15px}
+.feature .tileicon{background:#ffffff25;color:#fff}
+.featurecopy .label{font-weight:680;font-size:21px;color:white}
+.featurecopy .sub,.featurefoot{color:#f3f4ff}
+.featurefoot{border-top-color:#ffffff50}
+.featurefoot strong{font-weight:720;color:var(--highlight);font-size:24px}
+.feature .chev{color:#fff}
+:root[data-theme="graphite"] .feature .tileicon{background:var(--accent);color:white}
+:root[data-theme="graphite"] .feature:before{content:'';position:absolute;width:3px;inset:0 auto 0 0;background:var(--highlight)}
+.tileicon,.personal .tileicon{background:var(--category-a-bg);color:var(--category-a);border-radius:5px}
+.tileicon.sage,.personal .tileicon.sage{background:var(--category-b-bg);color:var(--category-b)}
+.tileicon.terracotta,.personal .tileicon.terracotta{background:var(--category-c-bg);color:var(--category-c)}
+.tileicon svg{stroke-width:1.75}
+.personal{border-top:3px solid var(--category-c);padding:11px}
+.personal:has(.sage){border-top-color:var(--category-b)}
+.addactivity{border:1px solid var(--line);background:var(--paper);color:var(--accent);border-radius:5px}
+.nav{background:var(--paper);border-color:var(--line)}
+.nav button{color:var(--muted)}
+.nav button.active{border-top-color:var(--accent);color:var(--accent);font-weight:700}
+.fab{background:var(--accent);color:#fff;border-radius:12px;box-shadow:0 6px 12px #24272b28}
+.link{color:var(--accent)}
+.assistantbar,.assistantbar .tileicon,.context,.bubble.user{background:var(--soft);color:var(--accent);border-color:var(--line)}
+.tabs button{background:var(--paper);border:1px solid var(--line);color:var(--ink)}
+.tabs .sel,.primary,.compose button{background:var(--accent);color:white;border-color:var(--accent)}
+.trip-hero{padding:14px 14px 14px 16px}
+.trip-hero h1{margin:0 0 6px;letter-spacing:-1.2px;font-weight:700;font-size:34px}
+.trip-tabs{border-bottom-color:var(--line)}
+.trip-tabs button{color:var(--muted)}
+.trip-tabs button.sel{color:var(--accent);border-bottom-color:var(--accent)}
+.budget-estimate.within{color:var(--green)}.budget-estimate.over{color:#ad1f34}
+.budget-target{color:var(--muted)}.budget-row:active{background:var(--soft)}
+.tasklist .taskrow .tileicon{color:var(--pending)}.tasklist .taskrow.done .tileicon{color:var(--green)}
+.tasklist .taskrow:active,.iconbtn:active{background:var(--soft)}
+.tasklist .taskrow .chev,.chev{color:var(--muted)}
+.calendar{border-color:var(--line);background:var(--line);border-radius:5px}
+.calendar-month,.calendar-day,.calendar-period,.calendar-cell,.calendar-cell.calendar-empty,.calendar-day.has-event{background:white}
+.calendar-day.has-event strong{color:var(--accent)}
+.calendar .calendar-event{background:var(--event-a-bg);border-left-color:var(--event-a);color:var(--event-a)}
+.calendar .calendar-event[data-event-id="walk"],.calendar .calendar-event[data-event-id="pincio"]{background:var(--event-a-bg);border-left-color:var(--event-a);color:var(--event-a)}
+.calendar .calendar-event[data-event-id="dinner"],.calendar .calendar-event[data-event-id="trastevere"]{background:var(--event-c-bg);border-left-color:var(--event-c);color:var(--event-c)}
+.calendar .calendar-event.fixed,.calendar .calendar-stay.pending{background:var(--event-b-bg);border-left-color:var(--event-b);color:var(--event-b)}
+.calendar .calendar-event.fixed.reserved{background:#daf3e5;border-left-color:#17663f;color:#17663f}
+.calendar .calendar-stay{background:var(--event-a-bg);border-left-color:var(--event-a);color:var(--event-a)}
+.calendar .calendar-event.fixed:not(.reserved) .calendar-state,.calendar-stay.pending .calendar-state{color:var(--event-b)}
+.calendar-state.confirmed{color:var(--green)}
+.suggestion-number,.map-pin.suggestion{border-color:var(--accent);color:var(--accent);background:white}
+.suggestion-item.selected{background:var(--soft);border-left-color:var(--accent)}
+.suggestion-item.selected .suggestion-number,.map-pin.suggestion.is-selected,.suggestion-add,.map-suggestion-add{background:var(--accent);color:#fff;border-color:var(--accent)}
+.map-pin.suggestion.is-selected{border-color:white;box-shadow:0 0 0 2px var(--accent)}
+.map-pin.planned{background:var(--accent)}
+.suggestion-item.selected .suggestion-row .chev,.placement-heading,.compact-placement .placement-cancel{color:var(--accent)}
+.placement-chip,.drag-ghost{background:var(--accent);color:white}
+.placement-bar{background:var(--soft);border-left-color:var(--accent)}
+.calendar .calendar-slot-target,.calendar .calendar-slot-target:hover,.calendar.is-dragging .calendar-cell[data-day]{background:var(--soft);box-shadow:inset 0 0 0 1px var(--line)}
+.calendar .slot-insert{color:var(--accent);background:var(--paper)}
+.calendar .calendar-cell.drop-hot,.calendar .calendar-cell.drop-empty{background:var(--soft)!important;box-shadow:inset 0 0 0 2px var(--accent)!important}
+.calendar .calendar-event.drop-before:before,.calendar .calendar-event.drop-after:after{background:var(--accent)}
+.sheet{background:var(--bg);border-radius:10px 10px 0 0}
+.sheet .card,.budget-field,.compose input{border-color:var(--line);background:var(--paper)}
+.switch.on{background:var(--accent)}
+.trip-map-panel{border-color:var(--line);border-radius:5px}
+.trip-map.local-map{height:250px;position:relative;background:#eff0ef;overflow:hidden;isolation:isolate}
+.local-map svg.map-diagram{position:absolute;inset:0;width:100%;height:100%;stroke:none;pointer-events:none}
+.local-pin{position:absolute;transform:translate(-50%,-50%);width:44px;height:44px;padding:0;display:grid;place-items:center;z-index:1}
+.local-pin:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:5px;z-index:2}
+.local-popup{position:absolute;bottom:22px;left:8px;right:8px;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:8px;background:white;border:1px solid var(--line);border-radius:5px;padding:8px 10px;box-shadow:0 2px 6px #0001}
+.local-popup[hidden]{display:none}
+.local-popup .local-close{font-size:18px;width:32px;height:36px;text-align:center;flex:none}
+.map-status.local-label{background:#ffffffdf;left:0;right:0;top:auto;bottom:0;padding:3px 8px;border-radius:0;font-size:10px;text-align:right}
+@media(min-width:560px){.shell{border-radius:15px}}
+@media(max-width:359px){.theme-choices button{font-size:10px;gap:3px}.studio-themebar{padding-left:8px;padding-right:8px}.trip-hero h1{font-size:28px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+</style></head><body><aside class="desktopnote">PRISM / SuperVPA<br>Prototype de navigation UX V0.11<br>Données et assistant simulés.</aside><div class="shell"><div class="studio-themebar"><div class="studio-label"><span>Studio · comparaison visuelle</span><span>V0.11</span></div><div class="theme-choices" role="group" aria-label="Variante graphique"><button data-style-choice="electric" aria-pressed="true"><span class="theme-dot" style="background:#0049f5"></span>Electric</button><button data-style-choice="chromatic" aria-pressed="false"><span class="theme-dot" style="background:#6031df"></span>Chromatic</button><button data-style-choice="graphite" aria-pressed="false"><span class="theme-dot" style="background:#ff7b12"></span>Graphite Pop</button></div></div><header class="top" id="top"></header><main class="main" id="main"></main><nav class="nav" id="nav" aria-label="Navigation principale"></nav><button class="fab" id="fab" aria-label="Parler au VPA" onclick="launchVPA()"></button><div id="live-status" class="status-only" role="status" aria-live="polite"></div><div id="modal"></div></div><script>
+const paths={home:'<path d="m3 10 9-7 9 7v10H3z"/><path d="M9 20v-6h6v6"/>',grid:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',chat:'<path d="M20 11a8 8 0 0 1-8 8H5l1-4a8 8 0 1 1 14-4Z"/><path d="M9 11h6"/>',brain:'<path d="M12 5c-3-4-7-1-7 2-3 1-3 6 0 7-1 4 4 6 7 3 3 3 8 1 7-3 3-1 3-6 0-7 0-3-4-6-7-2Z"/><path d="M12 5v12M8 9l-3 2m11-2 3 2M8 15l4-2m4 2-4-2"/>',user:'<circle cx="12" cy="8" r="3.5"/><path d="M5 20v-2a7 7 0 0 1 14 0v2"/>',trip:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M8 7v13m8-13v13"/>',car:'<path d="m5 10 2-5h10l2 5M3 11l2-1h14l2 1v6H3zM5 17v2m14-2v2M6 13h2m8 0h2"/>',basket:'<path d="M3 10h18l-3 10H6L3 10Zm4 0 5-7 5 7M10 14v3m4-3v3"/>',calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 4h3m3 0h3m-9 3h3"/>',chevron:'<path d="m9 6 6 6-6 6"/>',back:'<path d="m15 6-6 6 6 6"/>',wave:'<path d="M3 10v4m4-7v10m5-14v18m5-15v12m4-8v4"/>',plus:'<path d="M12 5v14M5 12h14"/>',heart:'<path d="M20 8c0-5-6-6-8-2-2-4-8-3-8 2 0 5 8 11 8 11s8-6 8-11Z"/>',settings:'<path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="16" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',wallet:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M21 10h-6v4h6"/>',bookmark:'<path d="M6 3h12v18l-6-4-6 4z"/>',map:'<path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16m6-14v16"/>',check:'<path d="m5 12 4 4L19 6"/>',x:'<path d="m6 6 12 12M18 6 6 18"/>',send:'<path d="m3 11 18-8-8 18-2-8-8-2Zm8 2L21 3"/>'};const I=(n,cl='')=>`<svg class="${cl}" viewBox="0 0 24 24" aria-hidden="true">${paths[n]||paths.grid}</svg>`;const modules=[{id:'wp',name:'Week-end',desc:'Organiser un séjour',icon:'trip',color:'',full:'Weekend Planner'},{id:'tc',name:'Mon véhicule',desc:'Découvrir une fonction',icon:'car',color:'sage',full:'Technical Coach'},{id:'ps',name:'Mes courses',desc:'Préparer ma liste',icon:'basket',color:'terracotta',full:'Personal Shopper'}];let activities=[{id:'rome',module:'wp',name:'Week-end à Rome',desc:'19 – 21 mars · 2 réservations à effectuer',state:'2 réservations à effectuer'},{id:'grocery',module:'ps',name:'Courses de la semaine',desc:'18 articles · Liste prête',state:'Liste prête'},{id:'acc',module:'tc',name:'Régulateur adaptatif',desc:'Explication consultée hier',state:'Explication consultée'}];const conversations=[{name:'Préparer notre week-end',desc:'Aujourd’hui · Véhicule',context:'Week-end à Rome'},{name:'Comprendre le régulateur',desc:'Hier · Véhicule',context:'Régulateur adaptatif'},{name:'Idées de repas',desc:'Lundi · Téléphone',context:'Courses de la semaine'}];if(new URLSearchParams(location.search).has('empty')){activities=[];conversations.length=0;}const storageKey='studio-compare-prism-ux-v03-rome';const budgetKey='studio-compare-prism-ux-v04-budget';const placementKey='studio-compare-prism-ux-placed-suggestions-v10';const estimatedBudget=420;let targetBudget=500;const params=new URLSearchParams(location.search);const emptyMode=params.has('empty');if(params.has('reset')){try{localStorage.removeItem(storageKey);localStorage.removeItem(budgetKey);localStorage.removeItem(placementKey)}catch{}params.delete('reset');history.replaceState(null,'',location.pathname+(params.size?'?'+params.toString():''))}try{const v=localStorage.getItem(budgetKey);if(v!==null&&Number.isFinite(Number(v))&&Number(v)>0)targetBudget=Number(v)}catch{}const romeTasks=[{id:'hotel',title:'Hébergement',sub:'Hôtel près du centre · 2 nuits',icon:'trip',details:'Du vendredi 19 au dimanche 21 mars · 2 personnes',place:'Secteur Trevi (indicatif)',latlng:[41.9009,12.4833],action:'Confirmer l’hébergement'},{id:'visit',title:'Visite guidée',sub:'Samedi 20 mars · 14 h 30',icon:'calendar',details:'Samedi 20 mars à 14 h 30 · 2 personnes',place:'Colisée',latlng:[41.8903,12.4922],action:'Réserver la visite guidée'}];let completed=[];try{const saved=JSON.parse(localStorage.getItem(storageKey)||'[]');if(Array.isArray(saved))completed=saved.filter(x=>romeTasks.some(t=>t.id===x))}catch{}function remaining(){return romeTasks.filter(t=>!completed.includes(t.id)).length}function syncRome(){const a=activities.find(a=>a.id==='rome');if(!a)return;const n=remaining();a.state=n===0?'Réservations confirmées':n===1?'1 réservation à effectuer':'2 réservations à effectuer';a.desc='19 – 21 mars · '+a.state}syncRome();let currentChat=0;let screen='home',active='home',selected=null,filter='all',detailtab='Récap',modalOpen=false,previous='activities';const $=id=>document.getElementById(id);const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const mod=id=>modules.find(m=>m.id===id);const badge=(m)=>`<span class="tileicon ${m.color}">${I(m.icon)}</span>`;const section=(t,body,action='')=>`<section class="section"><div class="sectionhead"><h2>${t}</h2>${action}</div>${body}</section>`;const row=(a)=>`<button class="card project" onclick="openActivity('${a.id}')">${badge(mod(a.module))}<div class="grow"><div class="label">${esc(a.name)}</div><div class="sub">${esc(a.desc)}</div></div>${I('chevron','chev')}</button>`;const tiles=()=>`<div class="grid">${modules.map(m=>`<button class="card module" onclick="openModule('${m.id}')">${badge(m)}<div class="label">${m.name}</div><div class="sub">${m.desc}</div></button>`).join('')}</div>`;const chatlist=(limit=conversations.length)=>conversations.slice(0,limit).map((c,i)=>`<button class="chatrow" onclick="openChat(${i})">${I('chat')}<div class="grow"><div class="label">${c.name}</div><div class="sub">${c.desc}</div></div>${I('chevron','chev')}</button>`).join('');const assistant=(ctx='')=>`<button class="assistantbar" onclick="openAssistant()"><span class="tileicon">${I('wave')}</span><div class="grow"><div class="label">Demander au VPA</div><div class="sub">${ctx?'À propos de cette activité':'Une question, une idée, un projet ?'}</div></div>${I('chevron','chev')}</button>`;
+function homeCards(){if(!activities.length)return '<div class="empty">Vos activités apparaîtront ici lorsque vous en aurez créé une.</div>';return '<div class="homegrid">'+activities.slice(0,3).map((a,i)=>i===0?`<button class="feature" onclick="openActivity('${a.id}')"><div class="featurecopy">${badge(mod(a.module))}<div class="grow"><div class="label">${esc(a.name)}</div><div class="sub">${a.id==='rome'?'19 – 21 mars · 2 personnes':esc(a.desc)}</div></div>${I('chevron','chev')}</div>${a.id==='rome'?`<div class="featurefoot">${remaining()?`<strong>${remaining()}</strong><span>réservation${remaining()>1?'s':''} à effectuer</span>`:`${I('check')}<span>Réservations confirmées</span>`}</div>`:''}</button>`:`<button class="personal" onclick="openActivity('${a.id}')">${badge(mod(a.module))}<div class="label">${esc(a.name)}</div><div class="sub">${esc(a.desc)}</div></button>`).join('')+'</div>'}function newActivitySheet(){showSheet('<div class="grow"><h2>Nouvelle activité</h2></div>',modules.filter(m=>m.id!=='pp').map(m=>`<button class="detailrow" onclick="closeSheet();createActivity('${m.id}')">${badge(m)}<div class="grow"><div class="label">${m.name}</div><div class="sub">${m.desc}</div></div>${I('chevron','chev')}</button>`).join('')+'<button class="addactivity" onclick="closeSheet();openAssistant(\'\')">'+I('wave')+' Autre demande au VPA</button>')}
+function fitPreview(){document.documentElement.style.setProperty('--preview-scale',Math.min(1,(innerHeight-24)/844,(innerWidth-24)/390))}addEventListener('resize',fitPreview);fitPreview();
+function navigate(s){pendingPlacement=null;screen=s;active=s;filter='all';selected=null;render()}function openModule(id){previous=screen==='home'?'home':'activities';screen='module';active='activities';selected=id;render()}function openActivity(id){pendingPlacement=null;previous=screen==='thread'?'thread':screen==='module'?'module':screen==='home'?'home':'activities';screen='detail';active='activities';selected=id;detailtab='Récap';render()}function back(){if(screen==='detail'&&previous==='thread'){openChat(currentChat);return}if(screen==='detail'&&previous==='module'){let a=activities.find(x=>x.id===selected);openModule(a.module)}else navigate(previous==='home'?'home':'activities')}function createActivity(id){let m=mod(id), a={id:'a'+Date.now(),module:id,name:id==='wp'?'Nouveau week-end':id==='ps'?'Nouvelle liste de courses':id==='tc'?'Nouvelle découverte':'Nouvelle semaine',desc:'À compléter',state:'À compléter'};activities.unshift(a);openActivity(a.id)}function setFilter(f){filter=f;render()}function setDetail(t){if(t!=='Planning')pendingPlacement=null;detailtab=t;render(false)}
+function render(reset=true){disposeTripMap();let title={home:'SuperVPA',activities:'Activités',assistant:'Historique',thread:'Conversation',memory:'Mémoire',profile:'Profil',module:mod(selected)?.name,detail:activities.find(a=>a.id===selected)?.module==='wp'?'Week-end':activities.find(a=>a.id===selected)?.name}[screen];let sub=['module','detail','profile','thread'].includes(screen);$('top').innerHTML=`<div class="headleft">${sub?`<button class="iconbtn" aria-label="Retour" onclick="${screen==='profile'?'navigate(active)':screen==='thread'?'navigate(\'assistant\')':'back()'}">${I('back')}</button>`:''}<div class="brand">${screen==='home'?'Super<b>VPA</b>':esc(title||'')}</div></div>${screen!=='profile'?`<button class="iconbtn" aria-label="Profil et paramètres" onclick="screen='profile';render()">${I('user')}</button>`:''}`;let html='';if(screen==='home'){html=`<h1>Bonjour</h1>${section('Mes activités',homeCards()+'<button class="addactivity" onclick="newActivitySheet()">'+I('plus')+' Nouvelle activité</button>',activities.length?'<button class="link" onclick="navigate(\'activities\')">Tout voir</button>':'')}${conversations.length?section('Derniers échanges',chatlist(2),'<button class="link" onclick="navigate(\'assistant\')">Tout voir</button>'):''}`}else if(screen==='activities'){html=`<p class="muted">Vos projets, listes et découvertes, au même endroit.</p><div class="tabs">${[['all','Tout'],...modules.map(m=>[m.id,m.name])].map(([id,t])=>`<button class="${filter===id?'sel':''}" onclick="setFilter('${id}')">${t}</button>`).join('')}</div><div class="stack">${activities.filter(a=>filter==='all'||a.module===filter).map(row).join('')||'<div class="empty">Aucune activité pour le moment.</div>'}</div><button class="addactivity" onclick="newActivitySheet()">${I('plus')} Nouvelle activité</button>` }else if(screen==='assistant'){html=`<h1>Conversations</h1><p class="muted">Retrouvez vos échanges avec le VPA.</p>${section('Récents',chatlist())}<button class="addactivity" onclick="openAssistant('')">${I('plus')} Nouvelle conversation</button>`}else if(screen==='thread'){let c=conversations[currentChat];html=`<div class="thread"><h1>${esc(c.name)}</h1><p class="muted">${esc(c.desc)}</p>${c.context?`<button class="context" onclick="linkedActivity()">${esc(c.context)} · Voir l’activité</button>`:''}<div class="bubble user">${esc(['Aide-moi à organiser notre week-end à Rome.','Explique-moi le régulateur adaptatif.','Donne-moi des idées de repas pour cette semaine.'][currentChat]||'Bonjour')}</div><div class="bubble">${esc(['On a déjà retenu plusieurs idées. Le séjour reste à confirmer, notamment l’hébergement et la visite guidée.','Le régulateur adaptatif aide à maintenir une vitesse et une distance de suivi.','On peut construire une liste selon les repas que tu as choisis.'][currentChat]||'Comment puis-je vous aider ?')}</div><div id="messages"></div><form class="compose" onsubmit="mockSend(event)"><input id="draft" aria-label="Votre message" placeholder="Écrire un message…"><button aria-label="Envoyer">${I('send')}</button></form><p class="sub">Conversation de démonstration</p></div>`}else if(screen==='memory'){html=`<p class="muted">Consultez et contrôlez les informations utilisées pour personnaliser vos interactions.</p>${section('Informations mémorisées',`<div class="card">${[['user','À propos de moi','2 informations'],['heart','Mes préférences','3 informations'],['car','Mon expérience véhicule','2 informations']].map(([i,t,d],n)=>`<button class="detailrow" onclick="memorySheet(${n})">${I(i)}<div class="grow"><div class="label">${t}</div><div class="sub">${d} · exemples fictifs</div></div>${I('chevron','chev')}</button>`).join('')}</div>`)}${section('Personnalisation','<button class="card detailrow" onclick="screen=\'profile\';render()">'+I('settings')+'<div class="grow"><div class="label">Préférences d’interaction</div><div class="sub">Style, détail et proactivité</div></div>'+I('chevron','chev')+'</button>')}`}else if(screen==='profile'){html=`<p class="muted">Paramètres de l’expérience SuperVPA.</p>${section('Interaction',`<div class="card">${[['Réponses détaillées','Adapter la longueur des réponses'],['Proactivité','Autoriser les suggestions contextuelles']].map(([t,d],i)=>`<button class="detailrow" onclick="this.querySelector('.switch').classList.toggle('on')"><div class="grow"><div class="label">${t}</div><div class="sub">${d}</div></div><span class="switch ${i===0?'on':''}"></span></button>`).join('')}</div>`)}<div class="note">Paramètres visuels de démonstration, sans effet sur une IA réelle.</div>`}else if(screen==='module'){let m=mod(selected);html=`<div class="hero">${badge(m)}<h1>${m.full}</h1><p class="muted">${m.desc}</p></div><div class="section"><button class="primary" onclick="createActivity('${m.id}')">Créer une activité</button></div>${section('Mes activités',`<div class="stack">${activities.filter(a=>a.module===m.id).map(row).join('')||'<div class="empty">Aucune activité pour le moment.</div>'}</div>`)}<div class="note">Point d’entrée du module. Son expérience détaillée sera conçue lors du travail sur la mission.</div>`}else if(screen==='detail'){let a=activities.find(x=>x.id===selected),m=mod(a.module);let isRome=a.id==='rome';if(a.module==='wp'){html=`<div class="trip-hero"><div class="trip-title"><h1>${isRome?'Rome':esc(a.name)}</h1><p class="trip-meta muted">${I('calendar')}${isRome?'19 – 21 mars':esc(a.state)}</p>${isRome?'<p class="trip-meta-detail">2 personnes</p>':''}</div>${isRome?budgetOverview():''}</div><div class="trip-tabs" role="group" aria-label="Vue du séjour">${['Récap','Planning'].map(t=>`<button class="${detailtab===t?'sel':''}" aria-pressed="${detailtab===t}" onclick="setDetail('${t}')">${t}</button>`).join('')}</div>${detailtab==='Planning'?isRome?romePlanning():'<div class="empty" style="margin-top:16px">Aucun moment planifié.</div>':isRome?romeSummary()+romeMap():'<div class="empty" style="margin-top:16px">Les informations de votre séjour apparaîtront ici.</div>'}` }else{html=`<div class="hero"><span class="eyebrow">${m.full}</span><h1>${esc(a.name)}</h1><p class="muted">${esc(a.state)}</p></div><div class="note">Le détail de cette mission reste à concevoir.</div>`}}$('main').innerHTML=html;if(reset)$('main').scrollTop=0;$('nav').innerHTML=[['home','home','Accueil'],['activities','grid','Activités'],['assistant','chat','Historique'],['memory','brain','Mémoire']].map(([id,i,t])=>`<button class="${active===id?'active':''}" onclick="navigate('${id}')" ${active===id?'aria-current="page"':''}>${I(i)}${t}</button>`).join('');$('fab').innerHTML=I('wave');$('fab').style.display=screen==='thread'?'none':'grid';if(screen==='detail'&&selected==='rome'&&detailtab==='Récap')initTripMap()}
+const euro=n=>new Intl.NumberFormat('fr-FR',{style:'currency',currency:'EUR',maximumFractionDigits:0}).format(n);
+function budgetOverview(){const cl=targetBudget>=estimatedBudget?'within':'over';return `<button class="budget-row" onclick="editBudget()" aria-label="Budget estimé ${euro(estimatedBudget)}, budget souhaité ${euro(targetBudget)}, ${cl==='within'?'budget respecté':'budget dépassé'}. Modifier le budget souhaité" title="Budget estimé / souhaité"><strong class="budget-estimate ${cl}">${euro(estimatedBudget)}</strong><span class="budget-target">${euro(targetBudget)}</span>${I('chevron','budget-chevron')}</button>`}
+function editBudget(){showSheet('<div class="grow"><h2>Budget du séjour</h2></div>',`<div class="budget-edit-summary"><span>Budget estimé</span><strong>${euro(estimatedBudget)}</strong></div><form class="budget-form" onsubmit="saveBudget(event)"><label for="budgetInput">Budget souhaité (€)</label><input id="budgetInput" class="budget-field" inputmode="numeric" type="number" step="1" min="1" max="1000000" required value="${targetBudget}"><p id="budgetError" class="budget-error" role="alert"></p><button class="primary" type="submit">Enregistrer</button></form>`)}
+function saveBudget(e){e.preventDefault();const n=Number($('budgetInput').value);if(!Number.isInteger(n)||n<=0||n>1000000){$('budgetError').textContent='Saisissez un montant valide.';return}targetBudget=n;if(!emptyMode){try{localStorage.setItem(budgetKey,String(n))}catch{}}closeSheet();render(false);announce('Budget souhaité mis à jour')}
+
+/* Carte et suggestions du séjour : la consultation d'une idée ne modifie pas le planning. */
+const flexiblePlaces=[{id:'walk',title:'Balade dans le centre',place:'Piazza Navona',latlng:[41.899,12.4731],sub:'Samedi 20 mars · Matin'}];
+const suggestedPlaces=[
+  {id:'pincio',number:1,title:'Terrasse du Pincio',place:'Pincio',latlng:[41.911316,12.477798],sub:'Point de vue · 30–45 min',description:'Un panorama sur Rome, pour une pause entre deux visites.'},
+  {id:'trastevere',number:2,title:'Découvrir Trastevere',place:'Piazza di Santa Maria in Trastevere',latlng:[41.8893784,12.4701817],sub:'Balade · 1 h',description:'Flâner dans le quartier autour de la place Santa Maria et repérer un endroit pour dîner.'}
+];
+let tripMap=null,tripMapView=null,focusedMapPlace=null,selectedSuggestion=null;
+
+const tripDays=[{id:'19',short:'Ven.',label:'Vendredi 19 mars'},{id:'20',short:'Sam.',label:'Samedi 20 mars'},{id:'21',short:'Dim.',label:'Dimanche 21 mars'}];
+const tripPeriods=[{id:'morning',label:'Matin'},{id:'afternoon',label:'Après-midi'},{id:'evening',label:'Soir'}];
+const baseEvents=[
+ {id:'walk',title:'Balade dans le centre',place:'Piazza Navona',description:'Balade libre dans le centre historique.',sub:'Balade'},
+ {id:'visit',title:'Visite guidée',place:'Colisée',sub:'14 h 30',fixed:true},
+ {id:'dinner',title:'Dîner libre',place:'',description:'Restaurant à choisir.',sub:'Dîner'}
+];
+const planEvents=[...baseEvents,...suggestedPlaces];
+const eventById=id=>planEvents.find(p=>p.id===id);
+const isSuggestion=id=>suggestedPlaces.some(p=>p.id===id);
+const availableSuggestions=()=>suggestedPlaces.filter(p=>!placements[p.id]).map((p,i)=>({...p,number:i+1}));
+const slotLabel=(day,period)=>tripDays.find(d=>d.id===day)?.label+' · '+tripPeriods.find(p=>p.id===period)?.label;
+const visitDate=()=>tripDays.find(d=>d.id===placements.visit.day).label;
+let placements={walk:{day:'20',period:'morning',order:0},visit:{day:'20',period:'afternoon',order:0},dinner:{day:'20',period:'evening',order:0}},pendingPlacement=null,dragState=null,suppressDragClickUntil=0;
+function validSlot(day,period){return tripDays.some(d=>d.id===day)&&tripPeriods.some(p=>p.id===period)}
+try{
+ const saved=JSON.parse(localStorage.getItem(placementKey)||'{}');
+ if(saved&&typeof saved==='object'&&!emptyMode)planEvents.forEach(p=>{
+  const x=saved[p.id];if(x&&validSlot(x.day,x.period)&&(!p.fixed||x.period==='afternoon'))placements[p.id]={day:x.day,period:x.period,order:Number.isFinite(x.order)?x.order:100+planEvents.indexOf(p)};
+ });
+}catch{}
+function syncVisitTask(){
+ const t=romeTasks.find(t=>t.id==='visit');t.sub=visitDate()+' · 14 h 30';t.details=visitDate()+' à 14 h 30 · 2 personnes';
+}
+syncVisitTask();
+function recordsInSlot(day,period,except=null){
+ return planEvents.filter(p=>p.id!==except&&placements[p.id]?.day===day&&placements[p.id]?.period===period).sort((a,b)=>placements[a.id].order-placements[b.id].order);
+}
+function canPlace(id,day,period){
+ if(!eventById(id)||!validSlot(day,period))return false;
+ if(id==='visit')return period==='afternoon'&&(!completed.includes('visit')||day===placements.visit.day);
+ return true;
+}
+function savePlacements(){if(!emptyMode){try{localStorage.setItem(placementKey,JSON.stringify(placements))}catch{}}}
+function beginPlacement(id){
+ if(!eventById(id))return;closeSheet();pendingPlacement=id;detailtab='Planning';render();
+}
+function cancelPlacement(){pendingPlacement=null;render(false)}
+function commitPlacement(id,day,period,beforeId=null){
+ if(!canPlace(id,day,period))return;
+ const prev=placements[id],wasPlaced=Boolean(prev),items=recordsInSlot(day,period,id).map(p=>p.id);
+ const index=beforeId===null?-1:items.indexOf(beforeId);items.splice(index<0?items.length:index,0,id);
+ if(prev&&(prev.day!==day||prev.period!==period))recordsInSlot(prev.day,prev.period,id).forEach((p,i)=>{placements[p.id]={...placements[p.id],order:i}});
+ items.forEach((key,i)=>{placements[key]={day,period,order:i}});syncVisitTask();savePlacements();
+ pendingPlacement=null;if(selectedSuggestion===id)selectedSuggestion=null;focusedMapPlace=id;
+ detailtab='Planning';render(false);announce(wasPlaced?'Activité déplacée':'Activité ajoutée au planning');
+}
+function removePlacedSuggestion(id){
+ if(!isSuggestion(id)||!placements[id])return;
+ const prev=placements[id];delete placements[id];recordsInSlot(prev.day,prev.period).forEach((p,i)=>{placements[p.id].order=i});
+ savePlacements();if(focusedMapPlace===id)focusedMapPlace=null;pendingPlacement=null;closeSheet();render(false);announce('Activité retirée du planning');
+}
+function openPlannedSuggestion(id){
+ if(Date.now()<suppressDragClickUntil)return;
+ const p=eventById(id),slot=placements[id];if(!p||!slot)return;
+ if(id==='visit'){openTask(id);return}
+ showSheet('<div class="grow"><h2>'+esc(p.title)+'</h2><p class="sub">'+esc(slotLabel(slot.day,slot.period))+'</p></div>',
+ '<div class="card taskdetail">'+(p.place?'<div class="label">'+esc(p.place)+'</div>':'')+(isSuggestion(id)?'<p class="muted">'+esc(p.sub)+'</p>':'')+'<p>'+esc(p.description)+'</p></div><button class="primary" onclick="beginPlacement(\''+id+'\')">Déplacer</button>'+(isSuggestion(id)?'<button class="secondary" onclick="removePlacedSuggestion(\''+id+'\')">Retirer du planning</button>':''));
+}
+function startSuggestionDrag(e,id){
+ if(e.button!==0||dragState||!eventById(id))return;
+ const source=e.currentTarget,fromTray=source.classList.contains('placement-chip');
+ const d={id,source,pointerId:e.pointerId,x:e.clientX,y:e.clientY,lastX:e.clientX,lastY:e.clientY,active:false,ghost:null,target:null,hold:!fromTray&&e.pointerType==='touch',timer:null,moved:false};
+ dragState=d;try{source.setPointerCapture(e.pointerId)}catch{}
+ if(d.hold)d.timer=setTimeout(()=>{if(dragState===d)activateDrag(d)},300);
+}
+function activateDrag(d){
+ if(d.active)return;clearTimeout(d.timer);d.active=true;
+ const ghost=document.createElement('div');ghost.className='drag-ghost';ghost.textContent=eventById(d.id).title;
+ document.body.appendChild(ghost);d.ghost=ghost;ghost.style.left=d.lastX+'px';ghost.style.top=d.lastY+'px';
+ document.querySelector('.calendar')?.classList.add('is-dragging');d.source.classList.add('is-source');
+}
+function dragTarget(x,y,id){
+ const hit=document.elementFromPoint(x,y),cell=hit?.closest('.calendar-cell[data-day][data-period]');
+ if(!cell||!canPlace(id,cell.dataset.day,cell.dataset.period))return null;
+ const insertion=hit.closest('[data-insert-before]');
+ if(insertion&&cell.contains(insertion))return {cell,before:insertion.dataset.insertBefore||null,indicator:insertion,edge:'insert'};
+ const cards=[...cell.querySelectorAll('[data-event-id]')].filter(el=>el.dataset.eventId!==id);
+ const before=cards.find(el=>y<el.getBoundingClientRect().top+el.getBoundingClientRect().height/2);
+ if(before)return {cell,before:before.dataset.eventId,indicator:before,edge:'before'};
+ return {cell,before:null,indicator:cards.at(-1)||cell,edge:cards.length?'after':'empty'};
+}
+function clearDragTarget(t){if(!t)return;t.cell.classList.remove('drop-hot');t.indicator.classList.remove('drop-before','drop-after','drop-insert','drop-empty')}
+function paintDragTarget(t){if(!t)return;t.cell.classList.add('drop-hot');t.indicator.classList.add('drop-'+t.edge)}
+function updateSuggestionDrag(e){
+ const d=dragState;if(!d||e.pointerId!==d.pointerId)return;d.lastX=e.clientX;d.lastY=e.clientY;
+ const distance=Math.hypot(e.clientX-d.x,e.clientY-d.y);
+ if(distance>=7)d.moved=true;
+ if(!d.active){
+  if(distance<7||d.hold)return;
+  activateDrag(d);
+ }
+ e.preventDefault();d.ghost.style.left=e.clientX+'px';d.ghost.style.top=e.clientY+'px';
+ clearDragTarget(d.target);d.target=dragTarget(e.clientX,e.clientY,d.id);paintDragTarget(d.target);
+ const main=$('main'),rect=main?.getBoundingClientRect();
+ if(rect){if(e.clientY>rect.bottom-38)main.scrollTop+=9;else if(e.clientY<rect.top+38)main.scrollTop-=9;}
+}
+function finishSuggestionDrag(e,cancel=false){
+ const d=dragState;if(!d||e.pointerId!==d.pointerId)return;dragState=null;clearTimeout(d.timer);
+ const target=d.active&&d.moved&&!cancel?dragTarget(e.clientX,e.clientY,d.id):null;
+ d.ghost?.remove();clearDragTarget(d.target);d.source.classList.remove('is-source');document.querySelector('.calendar')?.classList.remove('is-dragging');
+ try{d.source.releasePointerCapture(e.pointerId)}catch{}
+ if(!d.active){if(d.moved)suppressDragClickUntil=Date.now()+250;return}
+ suppressDragClickUntil=Date.now()+250;e.preventDefault();
+ if(target)commitPlacement(d.id,target.cell.dataset.day,target.cell.dataset.period,target.before);
+ else if(d.moved&&!cancel)announce('Créneau indisponible');
+}
+document.addEventListener('pointermove',updateSuggestionDrag,{passive:false});
+document.addEventListener('pointerup',e=>finishSuggestionDrag(e));
+document.addEventListener('pointercancel',e=>finishSuggestionDrag(e,true));
+document.addEventListener('click',e=>{if(Date.now()<suppressDragClickUntil&&e.target.closest('.calendar-cell,[data-drag-source]')){e.preventDefault();e.stopImmediatePropagation()}},true);
+
+let librePromise=null,leafletPromise=null,preferRaster=false;
+function tripPlaces(){
+  return [...romeTasks.map(t=>({...t,task:true,state:completed.includes(t.id)?'reserved':'pending'})),...flexiblePlaces.map(t=>({...t,task:false,state:'planned',placed:true,sub:slotLabel(placements[t.id].day,placements[t.id].period)})),...suggestedPlaces.map(t=>({...t,number:availableSuggestions().find(p=>p.id===t.id)?.number,task:false,state:placements[t.id]?'planned':'suggestion',placed:Boolean(placements[t.id]),sub:placements[t.id]?slotLabel(placements[t.id].day,placements[t.id].period):t.sub}))];
+}
+const placeStatus=p=>({pending:'À réserver',reserved:'Réservé',planned:'Prévu',suggestion:'Suggestion'}[p.state]);
+const pinIcon=p=>p.state==='reserved'?'check':p.state==='pending'?'calendar':'map';
+function markerHTML(p){
+  const selected=p.id===selectedSuggestion&&p.state==='suggestion';
+  return '<span class="map-pin '+p.state+(selected?' is-selected':'')+'">'+(p.state==='suggestion'?p.number:I(pinIcon(p)))+'</span>';
+}
+function suggestionRows(){
+  return availableSuggestions().map(p=>{
+    const active=p.id===selectedSuggestion;
+    return '<div class="suggestion-item'+(active?' selected':'')+'"><button id="suggestion-'+p.id+'" class="suggestion-row" onclick="selectTripPlace(\''+p.id+'\',\'row\')" aria-expanded="'+active+'" aria-controls="suggestion-detail-'+p.id+'"><span class="suggestion-number">'+p.number+'</span><span class="grow"><span class="label">'+esc(p.title)+'</span><span class="sub">'+esc(p.sub)+'</span></span>'+I('chevron','chev')+'</button><div id="suggestion-detail-'+p.id+'" class="suggestion-detail"'+(active?'':' hidden')+'><p>'+esc(p.description)+'</p><p class="sub">'+esc(p.place)+'</p><button class="suggestion-add" onclick="beginPlacement(\''+p.id+'\')" aria-label="Ajouter '+esc(p.title)+' au planning">'+I('plus')+' Ajouter</button></div></div>';
+  }).join('');
+}
+function romeMap(){
+  return '<section class="section trip-map-section"><div class="sectionhead"><h2>Lieux</h2></div><div class="trip-map-panel"><div id="tripMap" class="trip-map" aria-label="Carte interactive des lieux retenus et suggérés à Rome"></div><div id="mapStatus" class="map-status" role="status">Chargement de la carte…</div></div></section>'+
+    (suggestedPlaces.some(p=>!placements[p.id])?'<section class="section suggestion-section"><div class="sectionhead"><h2>Suggestions du VPA</h2></div><div id="suggestionList">'+suggestionRows()+'</div></section>':'');
+}
+function refreshSuggestions(){
+  const el=$('suggestionList');if(!el)return;
+  // Conserver les boutons en place pour ne pas déplacer le focus clavier.
+  suggestedPlaces.forEach(p=>{
+    const row=$('suggestion-'+p.id),detail=$('suggestion-detail-'+p.id);
+    if(!row||!detail)return;
+    const active=p.id===selectedSuggestion;
+    row.setAttribute('aria-expanded',String(active));row.parentElement.classList.toggle('selected',active);detail.hidden=!active;
+  });
+}
+function disposeTripMap(){
+  if(!tripMap)return;
+  try{tripMapView=tripMap.getView()}catch{}
+  try{tripMap.remove()}catch{}
+  tripMap=null;
+}
+function placePopup(p){
+ if(p.state==='suggestion')return '<button class="map-suggestion-add" onclick="beginPlacement(\''+p.id+'\')" aria-label="Ajouter '+esc(p.title)+' au planning">'+I('plus')+'</button>';
+ const title='<span class="label">'+esc(p.title)+'</span>';
+ const content='<div class="sub">'+esc(p.place)+'</div><div class="sub">'+esc(p.task&&p.id==='hotel'?'19 – 21 mars · 2 nuits':p.sub)+'</div><div class="place-state '+p.state+'">'+placeStatus(p)+'</div>';
+ return '<div class="place-popup">'+(p.task||p.placed?'<button class="popup-title" onclick="'+(p.task?'openTask':'openPlannedSuggestion')+'(\''+p.id+'\')">'+title+I('chevron','chev')+'</button>':title)+content+'</div>';
+}
+// Isolated comparator only: the existing suggested and selected places are projected
+// onto a schematic surface. No external map tiles, scripts, or search requests.
+function initTripMap(){
+  const container=$('tripMap'),status=$('mapStatus');if(!container||!status)return;
+  container.classList.add('local-map');
+  status.hidden=false;status.textContent='Schéma local · non cartographique';status.classList.add('local-label');
+  const projection=p=>{
+    const [lat,lon]=p.latlng;
+    return {x:15+70*(lon-12.4700)/.0230,y:14+65*(41.9120-lat)/.0230};
+  };
+  const backdrop='<svg class="map-diagram" viewBox="0 0 320 250" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="250" fill="#ecedeb"/><path d="M22 18L96 23 107 52 166 48 195 63 254 52 300 92M6 80L64 88 100 62 133 102 188 105 232 84 310 126M4 140L63 131 111 155 160 147 211 177 320 157M20 211L84 181 138 207 195 189 252 224 320 202M48 0L42 61 78 114 56 170 90 250M122 0L127 57 112 100 147 161 139 250M222 0L204 58 230 121 199 192 221 250M280 0L266 87 291 153 276 244" stroke="white" stroke-width="8" fill="none"/><path d="M80 -15C55 25 139 62 85 104S17 153 62 181 134 222 100 267" stroke="#b6dce5" stroke-width="13" fill="none"/><rect x="153" y="12" width="62" height="31" rx="8" fill="#cfe5d4"/><text x="164" y="30" fill="#385a43" font-size="9" stroke="none">Pincio</text><text x="132" y="115" fill="#6a6d6a" font-size="10" stroke="none">Centro</text><text x="15" y="231" fill="#6a6d6a" font-size="9" stroke="none">Trastevere</text><text x="260" y="220" fill="#6a6d6a" font-size="9" stroke="none">Colisée</text></svg>';
+  function refresh(){
+    container.innerHTML=backdrop+tripPlaces().map(p=>{
+      const q=projection(p);
+      return '<button class="local-pin" style="left:'+q.x+'%;top:'+q.y+'%" aria-label="'+esc(p.title+' — '+placeStatus(p))+'" onclick="selectTripPlace(\''+p.id+'\',\'pin\')">'+markerHTML(p)+'</button>';
+    }).join('')+'<div class="local-popup" id="localPopup" hidden></div>';
+  }
+  function show(p){
+    const pop=$('localPopup');if(!pop)return;
+    const action=p.state==='suggestion'?'<div class="grow"><div class="label">'+esc(p.title)+'</div><div class="sub">'+esc(p.sub)+'</div></div>'+placePopup(p):'<div class="grow">'+placePopup(p)+'</div>';
+    pop.innerHTML=action+'<button class="local-close" aria-label="Fermer le détail du lieu" onclick="this.parentElement.hidden=true">×</button>';
+    pop.hidden=false;
+  }
+  tripMap={refresh,show,remove(){container.innerHTML=''},getView(){return null}};
+  refresh();
+  if(focusedMapPlace){const p=tripPlaces().find(x=>x.id===focusedMapPlace);if(p)show(p)}
+}
+
+function selectTripPlace(id,origin='pin'){
+  const p=tripPlaces().find(x=>x.id===id);if(!p)return;
+  focusedMapPlace=id;
+  if(p.state==='suggestion'){selectedSuggestion=id;refreshSuggestions();tripMap?.refresh()}
+  if(tripMap){tripMap.show(p);return}
+  if(p.task)openTask(p.id);
+}
+
+function calendarEvent(p,placing){
+ const slot=placements[p.id],done=completed.includes('visit'),tag=placing?'span':'button';
+ const action=placing?'':' type="button" data-drag-source="'+p.id+'" onpointerdown="startSuggestionDrag(event,\''+p.id+'\')" oncontextmenu="return false" onclick="openPlannedSuggestion(\''+p.id+'\')" aria-label="'+esc(p.title+', '+slotLabel(slot.day,slot.period)+(p.fixed?' · 14 h 30':'')+', déplacer')+'"';
+ if(p.fixed)return '<'+tag+' class="calendar-event fixed '+(done?'reserved':'')+'" data-event-id="'+p.id+'"'+action+'><span class="calendar-time">14 h 30</span><span class="cal-title">'+esc(p.title)+'</span><span class="calendar-state '+(done?'confirmed':'')+'">'+(done?'Réservée':'À réserver')+'</span></'+tag+'>';
+ return '<'+tag+' class="calendar-event'+(isSuggestion(p.id)?' placed-event':'')+'" data-event-id="'+p.id+'"'+action+'><span class="cal-title">'+esc(p.title)+'</span></'+tag+'>';
+}
+function insertButton(day,period,before,empty){
+ const p=eventById(pendingPlacement),target=before?eventById(before):null;
+ const label='Placer '+p.title+(target?' avant '+target.title:' en fin de créneau')+', '+slotLabel(day,period);
+ return '<button type="button" class="slot-insert'+(empty?' is-empty':'')+'" data-insert-before="'+(before||'')+'" onclick="commitPlacement(\''+p.id+'\',\''+day+'\',\''+period+'\','+(before?'\''+before+'\'':'null')+')" aria-label="'+esc(label)+'">'+I('plus')+'</button>';
+}
+function calendarSlot(day,period){
+ const attrs=' data-day="'+day+'" data-period="'+period+'"',placing=Boolean(pendingPlacement);
+ const events=recordsInSlot(day,period,placing?pendingPlacement:null),valid=placing&&canPlace(pendingPlacement,day,period);
+ let content='';
+ if(valid){
+   if(!events.length)content=insertButton(day,period,null,true);
+   else content=events.map(p=>insertButton(day,period,p.id,false)+calendarEvent(p,true)).join('')+insertButton(day,period,null,false);
+ }else content=events.map(p=>calendarEvent(p,placing)).join('');
+ return '<div class="calendar-cell'+(valid?' calendar-slot-target':placing?' placement-disabled':events.length?'':' calendar-empty')+'"'+attrs+(!placing&&!events.length?' aria-hidden="true"':'')+'>'+content+'</div>';
+}
+function romePlanning(){
+ const moving=eventById(pendingPlacement),hotelDone=completed.includes('hotel'),hotelTag=moving?'span':'button';
+ const placement=moving?'<div class="placement-bar compact-placement"><div class="placement-chip" data-drag-source="'+moving.id+'" onpointerdown="startSuggestionDrag(event,\''+moving.id+'\')" oncontextmenu="return false"><span class="grip" aria-hidden="true">⋮⋮</span><span class="grow">'+esc(moving.title)+'</span>'+(moving.fixed||isSuggestion(moving.id)?'<span class="placement-duration">'+esc(moving.sub.split(' · ').at(-1))+'</span>':'')+'</div><button class="iconbtn placement-cancel" onclick="cancelPlacement()" aria-label="Annuler le placement">'+I('x')+'</button></div>':'';
+ return placement+'<div class="calendar'+(moving?' placement-mode':'')+'" role="group" aria-label="Calendrier du 19 au 21 mars"><span class="calendar-month">Mars</span>'+
+ tripDays.map(d=>'<div class="calendar-day'+(Object.values(placements).some(x=>x.day===d.id)?' has-event':'')+'">'+d.short+'<strong>'+d.id+'</strong></div>').join('')+
+ '<span class="calendar-period">Séjour</span><div class="calendar-cell calendar-stay-cell"><'+hotelTag+' class="calendar-stay '+(hotelDone?'reserved':'pending')+'"'+(moving?'':' onclick="openTask(\'hotel\')" aria-label="Hébergement du vendredi 19 au dimanche 21 mars, '+(hotelDone?'réservé':'à réserver')+'"')+'>'+I(hotelDone?'check':'trip')+'<span class="grow"><span class="cal-title">Hôtel · 2 nuits</span><span class="calendar-state '+(hotelDone?'confirmed':'')+'">'+(hotelDone?'Réservé':'À réserver')+'</span></span></'+hotelTag+'></div>'+
+ tripPeriods.map(p=>'<span class="calendar-period">'+p.label+'</span>'+tripDays.map(d=>calendarSlot(d.id,p.id)).join('')).join('')+'</div>';
+}
+function romeSummary(){const todo=romeTasks.filter(t=>!completed.includes(t.id)),done=romeTasks.filter(t=>completed.includes(t.id));const task=t=>`<button class="taskrow ${completed.includes(t.id)?'done':''}" onclick="openTask('${t.id}')"><span class="tileicon">${I(completed.includes(t.id)?'check':t.icon)}</span><div class="grow"><div class="label">${t.title}</div><div class="sub">${t.sub}</div></div>${I('chevron','chev')}</button>`;return `<section class="section"><div class="sectionhead"><h2>${todo.length?'À réserver · '+todo.length:'À réserver'}</h2></div><div class="tasklist">${todo.length?todo.map(task).join(''):'<div class="empty">Toutes les réservations sont confirmées.</div>'}</div></section>${done.length?`<section class="section"><div class="sectionhead"><h2>Réservations confirmées</h2></div><div class="tasklist">${done.map(task).join('')}</div></section>`:''}`}
+function announce(msg){$('live-status').textContent=msg}
+function openTask(id){const t=romeTasks.find(t=>t.id===id);if(!t)return;const done=completed.includes(id);showSheet(`<span class="tileicon">${I(t.icon)}</span><div class="grow"><h2>${t.title}</h2><p class="sub">${done?'Réservation confirmée':'À réserver'}</p></div>`,`<div class="card taskdetail"><div class="label">${t.sub}</div><p class="muted">${esc(t.place)}</p><p class="muted">${t.details}</p><p class="muted">Réservation simulée.</p></div><button class="primary" onclick="setTask('${id}',${!done})">${done?'Remettre à réserver':'Marquer comme réservé'}</button>${id==='visit'?'<button class="secondary" onclick="beginPlacement(\'visit\')">Déplacer</button>':''}`)}
+function setTask(id,value){completed=value?[...new Set([...completed,id])]:completed.filter(x=>x!==id);if(!emptyMode){try{localStorage.setItem(storageKey,JSON.stringify(completed))}catch{}}syncRome();closeSheet();render(false);announce(value?'Réservation marquée comme confirmée':'Réservation remise à faire')}
+function openChat(i){currentChat=i;screen='thread';active='assistant';render()}function linkedActivity(){let a=activities.find(x=>x.name===conversations[currentChat].context);if(a)openActivity(a.id)}function launchVPA(){openAssistant()}function openAssistant(ctx,title='Nouvelle conversation'){if(ctx===undefined){ctx=screen==='detail'?activities.find(a=>a.id===selected)?.name:screen==='module'?mod(selected)?.name:''}showSheet(`${I('wave')}<div class="grow"><h2>${esc(title)}</h2><div class="sub">Assistant · simulation UX</div></div>`,`${ctx?`<div class="context">Contexte : ${esc(ctx)}</div>`:''}<div class="bubble">${ctx?'Que souhaitez-vous faire concernant cette activité ?':'Comment puis-je vous aider ?'}</div><div id="messages"></div><form class="compose" onsubmit="mockSend(event)"><input id="draft" aria-label="Votre message" placeholder="Écrire un message…" autocomplete="off"><button aria-label="Envoyer">${I('send')}</button></form><p class="sub">Aucun appel à un LLM, aucune donnée envoyée.</p>`)}function mockSend(e){e.preventDefault();let v=$('draft').value.trim();if(!v)return;$('messages').insertAdjacentHTML('beforeend',`<div class="bubble user">${esc(v)}</div><div class="bubble">Message reçu dans le prototype. La réponse et les actions seront disponibles après intégration du VPA.</div>`);$('draft').value=''}function showSheet(head,body){$('modal').innerHTML=`<div class="overlay" onclick="if(event.target===this)closeSheet()"><section class="sheet" role="dialog" aria-modal="true"><div class="handle"></div><div class="sheethead">${head}<button class="iconbtn" aria-label="Fermer" onclick="closeSheet()">${I('x')}</button></div>${body}</section></div>`}function closeSheet(){$('modal').innerHTML=''}function memorySheet(n){let a=[['À propos de moi','Prénom : Camille','Vit en Île-de-France'],['Mes préférences','Préfère les séjours flexibles','Aime la cuisine italienne','Préfère les trajets en train'],['Mon expérience véhicule','Véhicule récent','ACC expliqué']][n];showSheet(`<div class="grow"><h2>${a[0]}</h2><div class="sub">Exemples fictifs</div></div>`,a.slice(1).map(t=>`<div class="card detailrow"><div class="grow">${t}</div></div>`).join('')+'<div class="note">La gestion réelle des mémoires sera spécifiée ultérieurement.</div>')}document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});render();
+// Separate prototype namespace; never touch the existing V0.11 application's saved state.
+(function(){
+ const allowed=['electric','chromatic','graphite'];
+ function setTheme(theme){
+   if(!allowed.includes(theme))theme='electric';
+   document.documentElement.dataset.theme=theme;
+   document.querySelectorAll('[data-style-choice]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.styleChoice===theme)));
+   try{localStorage.setItem('prism-studio-compare-theme',theme)}catch{}
+ }
+ let initial='electric';try{initial=localStorage.getItem('prism-studio-compare-theme')||initial}catch{}
+ document.querySelectorAll('[data-style-choice]').forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.styleChoice)));
+ setTheme(initial);
+})();
+
+</script></body></html>
+
