@@ -53,3 +53,9 @@ V0.5 : récap compact avec estimation et objectif cliquables en haut à droite, 
 ### Retest V0.5
 
 Ouvrir le séjour, retrouver et modifier le budget souhaité en touchant les montants. Ouvrir le planning et retrouver la visite du samedi et les deux nuits d'hébergement. Vérifier les statuts depuis le calendrier. Recueillir le ressenti sur la lisibilité et la direction visuelle.
+
+## Retour V0.5 et évolution V0.6
+
+La lecture des informations du séjour et le calendrier sont jugés plus clairs. Retour visuel : palette trop désaturée sur téléphone et formes trop arrondies. Les notifications noires après validation et remise à faire sont jugées redondantes avec le changement de statut.
+
+V0.6 conserve les interactions et les données locales. L'identité mobile utilise un accent pétrole plus affirmé, un fond clair et des surfaces blanches, des angles courts, une grille de calendrier avec séparateurs fins, des onglets soulignés et des statuts colorés. Les confirmations visuelles temporaires sont supprimées ; les statuts restent visibles directement dans les listes et le calendrier, avec une annonce discrète pour les lecteurs d'écran. Contrastes des principales associations texte/fond vérifiés. Les tests fonctionnels du parcours et de la persistance passent.
