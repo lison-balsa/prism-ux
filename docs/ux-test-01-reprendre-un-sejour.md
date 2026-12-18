@@ -33,3 +33,13 @@ Ne pas indiquer les onglets et boutons avant le test. Aide graduelle si nécessa
 Les changements d'état sont simulés et conservés localement. Les réservations externes, la synchronisation véhicule-téléphone, les réponses du VPA et les autres missions ne sont pas encore implémentées. Ce test UX ne constitue pas un test de charge cognitive en conduite.
 
 Direction visuelle : [DENSO – Perceptibility](https://ux.system.denso.info/en/principle/perceptibility/), avec surfaces claires, espacements, hiérarchie et accent violet discret. Architecture de navigation conservée.
+
+## Retour formatif et évolution V0.4
+
+Premier essai informel sur téléphone : parcours déclaré réussi sans difficulté, y compris le changement de statut de réservation. Le rendu était jugé trop uniforme. Les onglets Favoris, Budget et À faire, le compteur Activités et la section Le projet n'apportaient pas de valeur apparente à ce parcours.
+
+V0.4 : deux vues Récap et Planning, budget estimé (420 € fictifs pour deux personnes) et budget souhaité (500 € modifiable) dans l'en-tête du séjour. L'écart est explicite et sa couleur distingue un dépassement du respect du budget. Les réservations restent dans le récap. Renforcement du contraste avec le graphite, des accents colorés et des surfaces claires. Conservation des statuts simulés de la version précédente. Aucun calcul de coût réel ni synchronisation externe.
+
+### Retest V0.4
+
+Reprendre le séjour existant sans réinitialisation. Vérifier la lisibilité du récap et l'identification du budget estimé et souhaité. Modifier le budget souhaité à 350 € et observer la compréhension de l'écart, puis le remettre à 500 €. Retrouver la visite dans le planning. Vérifier que le statut de réservation est conservé.
